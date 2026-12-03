@@ -176,6 +176,8 @@ UNANSWERABLE_QUESTION_IDS = {
     "q70bd8996ea",  # suspected/probable status depends on an unstated case definition
     "qab158e7623",  # probable-case criteria vary and are not supplied in the prompt
     "q067106efd9",  # symptom criteria alone do not establish a probable-case classification
+    "q874b8df9fd",  # the required variant/location answer choices are not shown
+    "q2202756072",  # asks which match is incorrect but gives no disease-agent pairs
 }
 
 # Keep the clearest prompt in repetitive definition clusters. Applied examples
