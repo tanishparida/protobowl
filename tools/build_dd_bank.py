@@ -26,6 +26,10 @@ QUESTION_EDITS = {
         "question": "CDC's original Winnable Battles included tobacco, obesity, HIV, teen pregnancy, food safety, healthcare-associated infections, and motor vehicle injuries. Which major chronic disease was not among those named priorities?",
         "answer": "Cancer",
     },
+    "q83b3a0ec32": {
+        "question": "Using evidence that lead exposure causes similar effects in animal models to support a causal link in humans illustrates which Bradford Hill criterion?",
+        "answer": "Analogy",
+    },
     "qf317bdbbac": {
         "question": "Reported cases suddenly spike. What finding would support a true outbreak rather than a reporting or testing artifact?",
         "answer": "Common-source exposure",
@@ -90,6 +94,14 @@ QUESTION_EDITS = {
         "question": "What is the time-course classification of influenza, which usually has sudden onset and short duration?",
         "answer": "Acute disease",
     },
+    "q298d5edb04": {
+        "question": "Public regulation restricts tobacco advertising to prevent the social conditions that lead people to start smoking. Which prevention level aims to stop risk factors from developing in the first place?",
+        "answer": "Primordial",
+    },
+    "q55d8465090": {
+        "question": "Antiviral treatment for a patient who already has influenza aims to limit complications of established disease. Which prevention level does this represent?",
+        "answer": "Tertiary",
+    },
     "q9fe31ee25c": {
         "question": "Which Gram-negative bacterium is an oxidase-positive, non-fermenting rod associated with hospital-acquired infections?",
         "answer": "Pseudomonas aeruginosa",
@@ -138,6 +150,31 @@ QUESTION_EDITS = {
         "question": "Does showing that vaccination prevents infection in an inoculated animal count as one of Koch's postulates?",
         "answer": "No",
     },
+    "q0fcde27b27": {
+        "question": "In hypothesis testing, failing to reject a false null hypothesis is which type of error?",
+        "answer": "Type II error",
+    },
+    "q5a006f3f5e": {
+        "question": "Vaccination before exposure is an example of which level of prevention?",
+        "answer": "Primary",
+    },
+}
+
+# These source items depend on an unstated case-definition scheme, a missing
+# outbreak time series, or an answer-key-specific interpretation. Since the
+# game does not show the original choices or source material, there is no
+# reliable way to make one answer uniquely correct from the prompt alone.
+UNANSWERABLE_QUESTION_IDS = {
+    "q22a953e572",  # nonstandard "procedure bias" label; not enough to identify it uniquely
+    "q70d4013f61",  # case classification depends on an unstated outbreak definition
+    "q590af6678a",  # similar studies could support consistency as well as analogy
+    "qc5d2ebd818",  # no case-onset curve or exposure interval is provided
+    "q951da9258a",  # trails to promote activity may be primary or primordial prevention
+    "q9b59309bbd",  # overlapping study groups do not uniquely identify a bias category
+    "qed7f78d10c",  # case status cannot be determined without the study's case definition
+    "q70bd8996ea",  # suspected/probable status depends on an unstated case definition
+    "qab158e7623",  # probable-case criteria vary and are not supplied in the prompt
+    "q067106efd9",  # symptom criteria alone do not establish a probable-case classification
 }
 
 # These labels make the existing topic groups browsable at a useful subcategory level.
@@ -182,6 +219,8 @@ def has_short_answers(q):
 
 out = []
 for q in QUESTIONS:
+    if q["id"] in UNANSWERABLE_QUESTION_IDS:
+        continue
     q = {**q, **QUESTION_EDITS.get(q["id"], {})}
     if not has_short_answers(q):
         continue
