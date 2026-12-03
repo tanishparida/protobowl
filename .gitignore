@@ -11,6 +11,8 @@ app.dev.js
 offline.appcache
 _compiled.js
 build/*
+!build/release
+!build/release/**
 deploy/*
 MANAGING.txt
 .DS_Store

@@ -101,8 +101,25 @@ renderParameters = ->
 	$('.categories')[0].options.add new Option('Everything', '')
 	$('.categories')[0].options.add new Option('Custom', 'custom')
 
+	groups = {}
 	for cat in room.categories
-		$('.categories')[0].options.add new Option(cat, cat)
+		[parent, child] = cat.split(' / ')
+		groups[parent] ?= []
+		groups[parent].push [cat, child or 'All concepts']
+
+	for parent, children of groups
+		group = document.createElement('optgroup')
+		group.label = parent
+		$('.categories')[0].appendChild group
+		all = document.createElement('option')
+		all.value = parent
+		all.text = "All #{parent}"
+		group.appendChild all
+		for [value, label] in children
+			option = document.createElement('option')
+			option.value = value
+			option.text = label
+			group.appendChild option
 		
 	render_categories()
 

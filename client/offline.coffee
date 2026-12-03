@@ -77,7 +77,7 @@ check_import_external = ->
 	, { keyRange: Questions.makeKeyRange({upper: 0}), index: 'seen' }
 
 import_external = ->
-	unless localStorage.sample_urls3
+	unless localStorage.sample_urls4
 		expanded = []
 		for sample in protobowl_config.samples
 			shorthand_regex = /\{(\d+)\-(\d+)\}/
@@ -88,12 +88,12 @@ import_external = ->
 			else
 				expanded.push sample
 
-		localStorage.sample_urls3 = JSON.stringify(expanded[i] for i in fisher_yates(expanded.length))
+		localStorage.sample_urls4 = JSON.stringify(expanded[i] for i in fisher_yates(expanded.length))
 	
 	# each question packet has 1000
-	samples = JSON.parse(localStorage.sample_urls3)
+	samples = JSON.parse(localStorage.sample_urls4)
 	url = samples.shift()
-	localStorage.sample_urls3 = JSON.stringify(samples)
+	localStorage.sample_urls4 = JSON.stringify(samples)
 	if url
 		load_sample url
 
@@ -120,12 +120,12 @@ load_sample = (url, cb = ->) ->
 	}
 
 import_batch = ->
-	for i in [0..10]
+	for i in [0..199]
 		for key, val of QUESTION_DB
 			question = val.shift()
 			continue unless question
 			import_question {
-				qid: question._id.$oid,
+				qid: question.qid || question._id?.$oid,
 				answer: question.answer,
 				category: question.category,
 				difficulty: question.difficulty,

@@ -1,0 +1,33 @@
+CACHE MANIFEST
+# INSERT_DATE Wed Dec 02 2026 23:26:33 GMT-0500 (Eastern Standard Time) # bfc0bcc91ccd859946010f9d00bebc5fd8568315
+
+CACHE:
+# START_FILES #
+/app.js
+/auth.js
+/cache.js
+/dd-questions.js
+/favicon.ico
+/jquery.js
+/offline.js
+/protobowl.css
+/img/android.png
+/img/christmas.png
+/img/dust.png
+/img/icon-transparent.png
+/img/ios.png
+/img/murrica.jpg
+/img/touch-icon.png
+/sound/ding.wav
+# END_FILES #
+
+
+//ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.min.js
+//netdna.bootstrapcdn.com/font-awesome/3.1.1/css/font-awesome.css
+//netdna.bootstrapcdn.com/font-awesome/3.1.1/font/fontawesome-webfont.woff?v=3.1.0
+
+NETWORK:
+*
+
+FALLBACK:
+/ offline.html

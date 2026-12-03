@@ -11,6 +11,7 @@ http = require 'http'
 https = require 'https'
 querystring = require 'querystring'
 url = require 'url'
+path = require 'path'
 os = require 'os'
 util = require 'util'
 crypto = require 'crypto'
@@ -26,10 +27,14 @@ express = require 'express'
 app = express()
 server = http.Server(app)
 
+# Serve the compiled DD ProtoBowl client from the same Cloud Run service as
+# Socket.IO so its room client can use a same-origin connection.
+app.use express.static(path.resolve(process.cwd(), 'build/release'))
+
 app.set 'views', "admin"
 app.set 'view options', layout: false
 app.set 'trust proxy', true
-app.use '/stalkermode', express.static('admin')
+app.use '/stalkermode', (req, res) -> res.send 404, 'Not found'
 
 # server = http.Server()
 io = require('socket.io')(server, {
@@ -1305,8 +1310,4 @@ app.get '/401', (req, res) -> res.render 'auth.jade', {}
 app.post '/401', (req, res) -> remote.authenticate(req, res)
 
 app.get '*', (req, res) ->
-	options = url.parse(req.url)
-	options.host = 'protobowl.com'
-	options.protocol = 'http'
-	res.writeHead 301, {Location: url.format(options)}
-	res.end()
+	res.sendfile path.resolve(process.cwd(), 'build/release/app.html')

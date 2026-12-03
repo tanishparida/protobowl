@@ -160,6 +160,8 @@ online_startup = ->
 	insecure_socket = null
 
 	[insecure_url, secure_url] = socket_pair
+	if secure_url is 'same-origin'
+		secure_url = location.protocol + '//' + location.host + '/'
 
 	if 'sock' of location.query
 		insecure_url = location.query.sock
@@ -422,13 +424,22 @@ class QuizRoomSlave extends QuizRoom
 		@load_questions ->
 			get_parameters(type, difficulty, cb)
 
+	category_filter: ->
+		return @distribution if @category is 'custom'
+		return @category unless @category and @category not in @categories
+		children = (category for category in @categories when category.indexOf(@category + ' / ') is 0)
+		return @category unless children.length
+		filter = {}
+		filter[category] = 1 for category in children
+		filter
+
 	count_questions: (type, difficulty, category, cb) ->
 		@load_questions ->
-			count_questions(type, difficulty, category, cb)
+			count_questions(type, difficulty, @category_filter(), cb)
 
 	get_question: (cb) ->
 		@load_questions =>
-			category = (if @category is 'custom' then @distribution else @category)
+			category = @category_filter()
 			get_question @type, @difficulty, category, (question) =>
 				cb(question || error_question)
 
@@ -445,7 +456,7 @@ room = new QuizRoomSlave(location.pathname.replace(/^\/*/g, '').toLowerCase() ||
 room.type = (if room.name.split('/').length is 2 then room.name.split('/')[0] else 'qb')
 me = new QuizPlayerSlave(room, 'temporary')
 do ->
-	document.title = "#{room.name} - Protobowl"
+	document.title = "#{room.name} - DD Quiz Bowl"
 	$('.room-name').text(room.name)
 	type_mapping = {
 		qb: 'Quizbowl'

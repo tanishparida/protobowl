@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: dd-protobowl-server
+    branch: dd-trainer
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: COOKIE_SECRET
+        generateValue: true
