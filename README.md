@@ -1,4 +1,4 @@
-# DD Quiz Bowl
+# DD Protobowl
 
 ProtoBowl adapted for Disease Detectives. The ProtoBowl room UI, multiplayer socket server, keyboard controls, settings, chat, leaderboard, player statistics, question history, solo/offline mode, and answer checker are retained. The original question prompts and answer key from the DD Trainer bank are used, and every answer is entered as free text.
 

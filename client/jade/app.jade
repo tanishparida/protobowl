@@ -2,11 +2,11 @@ doctype 5
 html(lang="en")
 	head
 		if offline
-			title Offline DD Quiz Bowl
+			title Offline DD Protobowl
 		else if development
-			title DD Quiz Bowl (dev)
+			title DD Protobowl (dev)
 		else
-			title DD Quiz Bowl
+			title DD Protobowl
 
 		meta(charset="utf-8")
 		meta(name="viewport", content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no")
@@ -17,7 +17,7 @@ html(lang="en")
 		meta(name="keywords", content="disease detectives,quiz bowl,science olympiad,multiplayer,practice")
 		meta(name="description", content="Disease Detectives quiz bowl with live rooms and typed answers")
 		meta(http-equiv="X-UA-Compatible", content="IE=Edge")
-		meta(name="apple-mobile-web-app-title", content="DD Quiz Bowl")
+		meta(name="apple-mobile-web-app-title", content="DD Protobowl")
 
 		style
 			.navbar, .sidebar, .actionbar, #team_modal, .modal-footer, .modal-header { display: none; }
@@ -41,7 +41,7 @@ html(lang="en")
 					a.brand(href="/")
 						span.logo
 							strong DD
-							| Quiz Bowl
+							|  Protobowl
 						if development
 							span.label.label-important ALPHA
 							| 
@@ -126,7 +126,7 @@ html(lang="en")
 				h3 About
 			div.modal-body
 				p
-					| DD Quiz Bowl adapts the ProtoBowl interface and server for Disease Detectives.
+					| DD Protobowl adapts the ProtoBowl interface and server for Disease Detectives.
 					| The existing question wording and answer key are preserved; all responses are typed.
 				p
 					| Based on <a href="https://github.com/neotenic/protobowl">neotenic/protobowl</a>,

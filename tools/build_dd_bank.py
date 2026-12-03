@@ -39,8 +39,21 @@ def subtopic(q):
             return label
     return "Other concepts"
 
+def answer_word_count(answer):
+    """Count words in one accepted answer, treating hyphenated terms as one."""
+    return len(re.findall(r"\b[\w]+(?:['’\-][\w]+)*\b", answer, re.UNICODE))
+
+def has_short_answers(q):
+    # ProtoBowl's typed-answer format works best with short, buzzable responses.
+    # Answers separated by | are accepted alternatives; every alternative must
+    # fit the four-word limit.
+    alternatives = [part.strip() for part in str(q.get("answer", "")).split("|")]
+    return bool(alternatives) and all(part and answer_word_count(part) <= 4 for part in alternatives)
+
 out = []
 for q in QUESTIONS:
+    if not has_short_answers(q):
+        continue
     topic = q["topic"]
     category = TOPICS.get(topic, topic)
     child = subtopic(q)
@@ -58,4 +71,4 @@ data_dir.mkdir(exist_ok=True)
 static_dir = ROOT / "client/static"
 script = "var QUESTION_DB = {dd: [" + ",".join(json.dumps(q, ensure_ascii=False) for q in out) + "]};\n"
 (static_dir / "dd-questions.js").write_text(script)
-print(f"Prepared {len(out)} DD questions with {len({q['category'] for q in out})} category/subcategory choices.")
+print(f"Prepared {len(out)} DD questions (removed {len(QUESTIONS) - len(out)} with answers over four words) with {len({q['category'] for q in out})} category/subcategory choices.")

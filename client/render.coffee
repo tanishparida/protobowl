@@ -1200,16 +1200,24 @@ create_bundle = (info) ->
 		# else
 		# 	el.addClass('visible-phone')
 
-	# field info.year + ' ' + info.difficulty + ' ' + info.category
+	# Some source titles already include their year. Prefer the year from the
+	# tournament title, and use the ending year for season ranges (e.g. 2025-2026).
+	tournamentTitle = info.tournament
+	titleYear = info.year
+	if tournamentTitle
+		yearMatch = /^(\d{4})(?:\s*[-–]\s*(\d{4}))?\s*(.*)$/.exec(tournamentTitle)
+		if yearMatch
+			titleYear = yearMatch[2] or yearMatch[1]
+			tournamentTitle = yearMatch[3]
 	
 	if info.tournament and info.date
 		field info.date
 	else if info.tournament and info.year
-		field info.year + ' ' + info.tournament
+		field (titleYear and titleYear + (tournamentTitle and ' ' + tournamentTitle or '') or tournamentTitle)
 	else if info.year
 		field info.year
 	else if info.tournament
-		field info.tournament
+		field (titleYear and titleYear + (tournamentTitle and ' ' + tournamentTitle or '') or tournamentTitle)
 	
 	field info.difficulty
 	field info.category

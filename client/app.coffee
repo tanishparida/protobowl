@@ -456,7 +456,7 @@ room = new QuizRoomSlave(location.pathname.replace(/^\/*/g, '').toLowerCase() ||
 room.type = (if room.name.split('/').length is 2 then room.name.split('/')[0] else 'qb')
 me = new QuizPlayerSlave(room, 'temporary')
 do ->
-	document.title = "#{room.name} - DD Quiz Bowl"
+	document.title = "#{room.name} - DD Protobowl"
 	$('.room-name').text(room.name)
 	type_mapping = {
 		qb: 'Quizbowl'

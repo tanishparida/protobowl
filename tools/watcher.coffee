@@ -23,8 +23,9 @@ app.use express.static(path.dirname(__dirname))
 
 server = http.Server(app)
 
-server.listen dev_port, ->
-	console.log 'server is listening on ' + dev_port
+unless process.env.BUILD_ONLY
+	server.listen dev_port, ->
+		console.log 'server is listening on ' + dev_port
 
 updater = new ws.server {
 	httpServer: server,
@@ -629,14 +630,15 @@ force_watch = ->
 
 console.log 'initializing filesystem listeners'
 
-fs.watch "shared", watcher
-fs.watch "client", watcher
-fs.watch "client/less", watcher
-fs.watch "client/lib", watcher
-fs.watch "client/jade", watcher
-fs.watch "protobowl.json", force_watch
-fs.watch "server", watcher
-fs.watch "server/admin", watcher
-fs.watch "protobowl.json", watcher
+unless process.env.BUILD_ONLY
+	fs.watch "shared", watcher
+	fs.watch "client", watcher
+	fs.watch "client/less", watcher
+	fs.watch "client/lib", watcher
+	fs.watch "client/jade", watcher
+	fs.watch "protobowl.json", force_watch
+	fs.watch "server", watcher
+	fs.watch "server/admin", watcher
+	fs.watch "protobowl.json", watcher
 
 do_update()
