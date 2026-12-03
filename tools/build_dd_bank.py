@@ -10,6 +10,136 @@ QUESTIONS = json.loads((TRAINER / "data/questions.json").read_text())
 BANK = json.loads((TRAINER / "data/bank.js").read_text().removeprefix("window.BANK = ").rstrip(";\n"))
 TOPICS = BANK["topics"]
 
+# Rewrite multiple-choice stems that depend on choices which ProtoBowl does
+# not display. Keep these edits in the generator so rebuilding the bank does
+# not reintroduce incomplete prompts.
+QUESTION_EDITS = {
+    "qd5516f58e2": {
+        "question": "Which GRADE upgrade factor describes an effect estimate too large to be plausibly explained by bias or confounding?",
+        "answer": "Large magnitude of effect",
+    },
+    "q860106be3a": {
+        "question": "What area of epidemiology gained prominence after the 2001 anthrax attacks?",
+        "answer": "Bioterrorism",
+    },
+    "qd52562a227": {
+        "question": "CDC's original Winnable Battles included tobacco, obesity, HIV, teen pregnancy, food safety, healthcare-associated infections, and motor vehicle injuries. Which major chronic disease was not among those named priorities?",
+        "answer": "Cancer",
+    },
+    "qf317bdbbac": {
+        "question": "Reported cases suddenly spike. What finding would support a true outbreak rather than a reporting or testing artifact?",
+        "answer": "Common-source exposure",
+    },
+    "q7fc0959561": {
+        "question": "Which invasive group A strep infection rapidly destroys fascia and deeper soft tissue?",
+        "answer": "Necrotizing fasciitis",
+    },
+    "q9bfbd2a072": {
+        "question": "Is the prodromal period part of the subclinical stage or the clinical stage?",
+        "answer": "Clinical stage",
+    },
+    "qa4ded177f3": {
+        "question": "Is simply grouping participants, without a defined method such as stratification or matching, a standard way to control confounding?",
+        "answer": "No",
+    },
+    "q02937d6007": {
+        "question": "Toxoid vaccines target bacterial toxins, such as tetanus toxin. Are toxoid vaccines used to prevent influenza?",
+        "answer": "No",
+    },
+    "q52e8c9f8ad": {
+        "question": "Which limitation makes Koch's postulates difficult to apply to viruses and other pathogens that cannot grow in pure culture?",
+        "answer": "Unculturable pathogens",
+    },
+    "q2423a0e140": {
+        "question": "Which WHO priority disease, named for a German city, is caused by a filovirus?",
+        "answer": "Marburg virus disease",
+    },
+    "q97035114c8": {
+        "question": "What outbreak timing interval can an epidemic curve help investigators estimate?",
+        "answer": "Likely exposure period",
+    },
+    "qff99b7fa63": {
+        "question": "Airborne particles can remain suspended and travel beyond close range. Is airborne spread classified as direct or indirect transmission?",
+        "answer": "Indirect transmission",
+    },
+    "qd0b024285b": {
+        "question": "Are insects classified as living vectors or inanimate vehicles of transmission?",
+        "answer": "Living vectors",
+    },
+    "q749bb1bee9": {
+        "question": "Routine mammography detects disease before symptoms appear. Which level of prevention does this screening represent?",
+        "answer": "Secondary",
+    },
+    "qe9fbbff955": {
+        "question": "Sensitivity is the proportion of people with disease who test positive. Is sensitivity one of the Bradford Hill criteria for causation?",
+        "answer": "No",
+    },
+    "q6b5838bb62": {
+        "question": "The incubation period is the time between infection and symptoms. Is it one of the six links in the chain of infection?",
+        "answer": "No",
+    },
+    "q9128fe47b1": {
+        "question": "Name two study methods that reduce bias: one that hides group information during assessment and one that assigns exposure randomly.",
+        "answer": "Blinding and randomization",
+    },
+    "q8874fc9370": {
+        "question": "Cancer, hypertension, and COPD are examples of which broad disease category?",
+        "answer": "Non-communicable diseases",
+    },
+    "qa433f3544d": {
+        "question": "What is the time-course classification of influenza, which usually has sudden onset and short duration?",
+        "answer": "Acute disease",
+    },
+    "q9fe31ee25c": {
+        "question": "Which Gram-negative bacterium is an oxidase-positive, non-fermenting rod associated with hospital-acquired infections?",
+        "answer": "Pseudomonas aeruginosa",
+    },
+    "qebccf9f8a2": {
+        "question": "Which mosquito-borne virus was first identified in Uganda's Zika Forest?",
+        "answer": "Zika virus",
+    },
+    "q6abd5312f9": {
+        "question": "Bordetella pertussis is a bacterium. What disease does it cause?",
+        "answer": "Whooping cough",
+    },
+    "qf3ebf49d64": {
+        "question": "What experimental study design randomly assigns participants to intervention and control groups?",
+        "answer": "Randomized controlled trial",
+    },
+    "q6331660f6d": {
+        "question": "Which epidemiologist is often called the father of modern epidemiology for his cholera investigations?",
+        "answer": "John Snow",
+    },
+    "qa01de8d4e9": {
+        "question": "Unlike bacteria, viruses, parasites, and fungi, which domain has no recognized human foodborne pathogens?",
+        "answer": "Archaea",
+    },
+    "q4cadef9077": {
+        "question": "Is a 'cyclical bimodal source' one of the standard epidemic curve patterns?",
+        "answer": "No",
+    },
+    "qf3c813066c": {
+        "question": "Does storing perishable food at room temperature help prevent foodborne illness?",
+        "answer": "No",
+    },
+    "qe8044d2eef": {
+        "question": "Is retrospective data collection typical of a clinical trial, which assigns an intervention and follows outcomes forward?",
+        "answer": "No",
+    },
+    "q16b38586d0": {
+        "question": "Is immediately declaring a national emergency a standard step of an outbreak investigation?",
+        "answer": "No",
+    },
+    "qbdbfcd7dca": {
+        "question": "Kissing can spread mononucleosis through direct contact. Is that direct or indirect transmission?",
+        "answer": "Direct transmission",
+    },
+    "q02b3977657": {
+        "question": "Does showing that vaccination prevents infection in an inoculated animal count as one of Koch's postulates?",
+        "answer": "No",
+    },
+}
+
 # These labels make the existing topic groups browsable at a useful subcategory level.
 SUBTOPICS = {
     "epi-basics": [("Rates & measures", r"rate|risk|incidence|prevalence|morbidity|mortality|attack rate|case fatality|relative risk|odds ratio"), ("Frequency & patterns", r"endemic|epidemic|pandemic|sporadic|hyperendemic|holoendemic|outbreak")],
@@ -52,6 +182,7 @@ def has_short_answers(q):
 
 out = []
 for q in QUESTIONS:
+    q = {**q, **QUESTION_EDITS.get(q["id"], {})}
     if not has_short_answers(q):
         continue
     topic = q["topic"]
