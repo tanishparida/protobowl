@@ -218,11 +218,15 @@ def has_short_answers(q):
     return bool(alternatives) and all(part and answer_word_count(part) <= 4 for part in alternatives)
 
 out = []
+unanswerable_count = 0
+long_answer_count = 0
 for q in QUESTIONS:
     if q["id"] in UNANSWERABLE_QUESTION_IDS:
+        unanswerable_count += 1
         continue
     q = {**q, **QUESTION_EDITS.get(q["id"], {})}
     if not has_short_answers(q):
+        long_answer_count += 1
         continue
     topic = q["topic"]
     category = TOPICS.get(topic, topic)
@@ -241,4 +245,4 @@ data_dir.mkdir(exist_ok=True)
 static_dir = ROOT / "client/static"
 script = "var QUESTION_DB = {dd: [" + ",".join(json.dumps(q, ensure_ascii=False) for q in out) + "]};\n"
 (static_dir / "dd-questions.js").write_text(script)
-print(f"Prepared {len(out)} DD questions (removed {len(QUESTIONS) - len(out)} with answers over four words) with {len({q['category'] for q in out})} category/subcategory choices.")
+print(f"Prepared {len(out)} DD questions; excluded {unanswerable_count} unanswerable prompts and {long_answer_count} with answers over four words, across {len({q['category'] for q in out})} category/subcategory choices.")
