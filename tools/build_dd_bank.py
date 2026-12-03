@@ -9,6 +9,7 @@ TRAINER = ROOT.parent / "Questionably-Ethical-Astronomy-Tool" / "dd_trainer"
 QUESTIONS = json.loads((TRAINER / "data/questions.json").read_text())
 BANK = json.loads((TRAINER / "data/bank.js").read_text().removeprefix("window.BANK = ").rstrip(";\n"))
 CURATED_QUESTIONS = json.loads((ROOT / "data/curated-dd-questions.json").read_text())
+CURATED_QUESTIONS += json.loads((ROOT / "data/expanded-dd-questions.json").read_text())
 TOPICS = BANK["topics"]
 
 # Rewrite multiple-choice stems that depend on choices which ProtoBowl does
@@ -302,7 +303,9 @@ for q in QUESTIONS:
     })
 
 curated_count = 0
-for qid, category, question, answer in CURATED_QUESTIONS:
+for item in CURATED_QUESTIONS:
+    qid, category, question, answer = item[:4]
+    difficulty = str(item[4]) if len(item) > 4 else "2"
     if has_missing_choices(question, answer):
         missing_choices_count += 1
         continue
@@ -311,7 +314,7 @@ for qid, category, question, answer in CURATED_QUESTIONS:
         continue
     out.append({
         "qid": qid, "type": "qb", "category": category,
-        "difficulty": "2", "question": question, "answer": answer,
+        "difficulty": difficulty, "question": question, "answer": answer,
         "tournament": "Original DD practice question", "year": "2026",
         "round": category.split(" / ", 1)[0], "num": qid,
         "source_type": "custom"
