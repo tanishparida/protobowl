@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TRAINER = ROOT.parent / "Questionably-Ethical-Astronomy-Tool" / "dd_trainer"
 QUESTIONS = json.loads((TRAINER / "data/questions.json").read_text())
 BANK = json.loads((TRAINER / "data/bank.js").read_text().removeprefix("window.BANK = ").rstrip(";\n"))
+CURATED_QUESTIONS = json.loads((ROOT / "data/curated-dd-questions.json").read_text())
 TOPICS = BANK["topics"]
 
 # Rewrite multiple-choice stems that depend on choices which ProtoBowl does
@@ -177,6 +178,38 @@ UNANSWERABLE_QUESTION_IDS = {
     "q067106efd9",  # symptom criteria alone do not establish a probable-case classification
 }
 
+# Keep the clearest prompt in repetitive definition clusters. Applied examples
+# and questions that test a genuinely different distinction remain available.
+DUPLICATE_QUESTION_IDS = {
+    "q540f46c2e7", "q276b5492e4", "q9f685b4fed",  # specificity
+    "qd950e20073",  # healthcare-associated infection
+    "qb8f3248c67", "qa780ece3cb", "q151ef1be6d", "q1453ff420c",  # quarantine
+    "q32b968949c",  # virulence
+    "q76bdb18ee1",  # necessary cause
+    "qa167364a0c", "q57bf17742c", "qe1011a0537",  # line listing
+    "q2e08a848b4", "q4665e0df46",  # etiology
+    "q79205fd69f", "q06a77a963e", "q8df9aeff14", "qd10f851e64",  # pathogenicity
+    "q0dfae9e144",  # fulminant
+    "qe97bb6bc1d",  # Mary Mallon
+    "q2021b56941", "q8a41f1c214", "q6fa6296faa", "q8a41f1c214",  # choropleth maps
+    "q74371aca24",  # SNP abbreviation
+    "q4879bc742b",  # R0
+    "qc6e2901adb",  # Bradford Hill
+    "q62ac4443ef",  # isolation
+    "qc7d3f6ff0f",  # Hawthorne effect
+    "qd115872ba3",  # rinderpest
+    "qd65370e815", "q0bb1ed6901", "qed5574b57a",  # sensitivity
+    "q088f3d309a",  # propagated epidemic curve
+    "q9eab89a9fd",  # herd-immunity threshold
+    "q013fb13735",  # iatrogenic illness
+    "q7fe4f9f781",  # convalescent carrier
+    "q9a5b2f9923",  # Type I error
+    "q1483773170",  # James Lind
+    "q81c1cfa4f1",  # fomite
+    "qd237f0cd1c", "q5fd95b8c48",  # cross-sectional study definition
+    "qff6775b602",  # zoonosis
+}
+
 # These labels make the existing topic groups browsable at a useful subcategory level.
 SUBTOPICS = {
     "epi-basics": [("Rates & measures", r"rate|risk|incidence|prevalence|morbidity|mortality|attack rate|case fatality|relative risk|odds ratio"), ("Frequency & patterns", r"endemic|epidemic|pandemic|sporadic|hyperendemic|holoendemic|outbreak")],
@@ -220,11 +253,19 @@ def has_short_answers(q):
 out = []
 unanswerable_count = 0
 long_answer_count = 0
+duplicate_count = 0
+binary_count = 0
 for q in QUESTIONS:
     if q["id"] in UNANSWERABLE_QUESTION_IDS:
         unanswerable_count += 1
         continue
+    if q["id"] in DUPLICATE_QUESTION_IDS:
+        duplicate_count += 1
+        continue
     q = {**q, **QUESTION_EDITS.get(q["id"], {})}
+    if q.get("type") == "tf" or str(q.get("answer", "")).strip().lower() in {"true", "false", "yes", "no"}:
+        binary_count += 1
+        continue
     if not has_short_answers(q):
         long_answer_count += 1
         continue
@@ -239,10 +280,24 @@ for q in QUESTIONS:
         "source_type": q.get("type", "short")
     })
 
+curated_count = 0
+for qid, category, question, answer in CURATED_QUESTIONS:
+    q = {"answer": answer}
+    if not has_short_answers(q):
+        continue
+    out.append({
+        "qid": qid, "type": "qb", "category": category,
+        "difficulty": "2", "question": question, "answer": answer,
+        "tournament": "Original DD practice question", "year": "2026",
+        "round": category.split(" / ", 1)[0], "num": qid,
+        "source_type": "custom"
+    })
+    curated_count += 1
+
 data_dir = ROOT / "data"
 data_dir.mkdir(exist_ok=True)
 (data_dir / "dd-questions.jsonl").write_text("".join(json.dumps(q, ensure_ascii=False) + "\n" for q in out))
 static_dir = ROOT / "client/static"
 script = "var QUESTION_DB = {dd: [" + ",".join(json.dumps(q, ensure_ascii=False) for q in out) + "]};\n"
 (static_dir / "dd-questions.js").write_text(script)
-print(f"Prepared {len(out)} DD questions; excluded {unanswerable_count} unanswerable prompts and {long_answer_count} with answers over four words, across {len({q['category'] for q in out})} category/subcategory choices.")
+print(f"Prepared {len(out)} DD questions, including {curated_count} original prompts; excluded {unanswerable_count} unanswerable prompts, {duplicate_count} repetitive prompts, {binary_count} true/false or yes/no prompts, and {long_answer_count} with answers over four words, across {len({q['category'] for q in out})} category/subcategory choices.")
