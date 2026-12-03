@@ -178,6 +178,8 @@ UNANSWERABLE_QUESTION_IDS = {
     "q067106efd9",  # symptom criteria alone do not establish a probable-case classification
     "q874b8df9fd",  # the required variant/location answer choices are not shown
     "q2202756072",  # asks which match is incorrect but gives no disease-agent pairs
+    "q7a76c30687",  # answer key says "all of these reasons" without showing choices
+    "q62afcd6dc9",  # asks for an incorrect vaccine/platform pairing without options
 }
 
 # Keep the clearest prompt in repetitive definition clusters. Applied examples
@@ -252,11 +254,25 @@ def has_short_answers(q):
     alternatives = [part.strip() for part in str(q.get("answer", "")).split("|")]
     return bool(alternatives) and all(part and answer_word_count(part) <= 4 for part in alternatives)
 
+def has_missing_choices(question, answer):
+    """Catch answer keys or stems that only make sense with hidden options."""
+    question = str(question)
+    answer = str(answer)
+    return bool(
+        re.search(r"\b(?:all|none) of (?:these|the above|the following)\b", answer, re.I)
+        or re.search(
+            r"\b(which|what)\b.*\b(?:correctly|incorrectly)\s+(?:matched|paired)\b",
+            question,
+            re.I,
+        )
+    )
+
 out = []
 unanswerable_count = 0
 long_answer_count = 0
 duplicate_count = 0
 binary_count = 0
+missing_choices_count = 0
 for q in QUESTIONS:
     if q["id"] in UNANSWERABLE_QUESTION_IDS:
         unanswerable_count += 1
@@ -267,6 +283,9 @@ for q in QUESTIONS:
     q = {**q, **QUESTION_EDITS.get(q["id"], {})}
     if q.get("type") == "tf" or str(q.get("answer", "")).strip().lower() in {"true", "false", "yes", "no"}:
         binary_count += 1
+        continue
+    if has_missing_choices(q["question"], q["answer"]):
+        missing_choices_count += 1
         continue
     if not has_short_answers(q):
         long_answer_count += 1
@@ -284,6 +303,9 @@ for q in QUESTIONS:
 
 curated_count = 0
 for qid, category, question, answer in CURATED_QUESTIONS:
+    if has_missing_choices(question, answer):
+        missing_choices_count += 1
+        continue
     q = {"answer": answer}
     if not has_short_answers(q):
         continue
@@ -302,4 +324,4 @@ data_dir.mkdir(exist_ok=True)
 static_dir = ROOT / "client/static"
 script = "var QUESTION_DB = {dd: [" + ",".join(json.dumps(q, ensure_ascii=False) for q in out) + "]};\n"
 (static_dir / "dd-questions.js").write_text(script)
-print(f"Prepared {len(out)} DD questions, including {curated_count} original prompts; excluded {unanswerable_count} unanswerable prompts, {duplicate_count} repetitive prompts, {binary_count} true/false or yes/no prompts, and {long_answer_count} with answers over four words, across {len({q['category'] for q in out})} category/subcategory choices.")
+print(f"Prepared {len(out)} DD questions, including {curated_count} original prompts; excluded {unanswerable_count} unanswerable prompts, {missing_choices_count} prompts that depend on hidden choices, {duplicate_count} repetitive prompts, {binary_count} true/false or yes/no prompts, and {long_answer_count} with answers over four words, across {len({q['category'] for q in out})} category/subcategory choices.")
