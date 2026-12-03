@@ -127,5 +127,21 @@
   ["custom-127", "Study design / Trials & interventions", "Participants receive treatment A for a month, then switch to treatment B after a washout period. What trial design is this?", "Crossover trial"],
   ["custom-128", "Study design / Observational designs", "Investigators match each case with a control of the same age and sex. What design feature is this?", "Matching"],
   ["custom-129", "Statistics concepts / Hypothesis tests & p-values", "A researcher sees a statistically significant result but the actual effect is too small to matter to patients. What distinction is this?", "Clinical significance"],
-  ["custom-130", "Statistics concepts / Confidence intervals & estimates", "A study is repeated with a much larger sample, and its confidence interval becomes narrower. What improved?", "Precision"]
+  ["custom-130", "Statistics concepts / Confidence intervals & estimates", "A study is repeated with a much larger sample, and its confidence interval becomes narrower. What improved?", "Precision"],
+  ["custom-131", "Famous outbreaks", "The 1993 Jack in the Box outbreak was linked to undercooked hamburgers. Which pathogen caused the severe illnesses?", "E. coli O157:H7"],
+  ["custom-132", "Famous outbreaks", "A multistate outbreak linked to cantaloupes in 2011 caused severe illness among pregnant people and older adults. Which pathogen was responsible?", "Listeria monocytogenes"],
+  ["custom-133", "Famous outbreaks", "The 1976 Philadelphia outbreak that gave Legionnaires’ disease its name occurred during what gathering?", "American Legion convention"],
+  ["custom-134", "Chronic, environmental & injury / Chronic & environmental disease", "A miner develops progressive lung scarring after years of inhaling crystalline silica dust. What disease is this?", "Silicosis"],
+  ["custom-135", "Chronic, environmental & injury / Chronic & environmental disease", "Which summary measure combines years lost to early death with years lived with disability?", "DALY"],
+  ["custom-136", "Chronic, environmental & injury / Chronic & environmental disease", "In burden-of-disease calculations, what quantity counts the years lost when someone dies earlier than expected?", "Years of life lost"],
+  ["custom-137", "Chronic, environmental & injury / Chronic & environmental disease", "A child with pica lives in a home with peeling paint and develops a high blood lead level. Which toxic metal is the concern?", "Lead"],
+  ["custom-138", "Foodborne & waterborne / Foodborne & waterborne outbreaks", "Several people develop rapid vomiting after eating rice that was cooked earlier and held warm for hours. Which bacterium is a likely cause?", "Bacillus cereus"],
+  ["custom-139", "Foodborne & waterborne / Foodborne & waterborne outbreaks", "A person develops fever and muscle pain after eating undercooked pork containing parasite larvae. Which parasite is a likely cause?", "Trichinella"],
+  ["custom-140", "Foodborne & waterborne / Foodborne & waterborne outbreaks", "People become ill after eating a toxin that bacteria produced in food before it was served. What type of foodborne illness is this?", "Food intoxication"],
+  ["custom-141", "Foodborne & waterborne / Foodborne & waterborne outbreaks", "People eat live bacteria in contaminated food, and the bacteria then multiply in the intestine. What type of illness is this?", "Foodborne infection"],
+  ["custom-142", "Organizations & policy / Public health organizations", "Which U.S. agency enforces workplace safety rules and investigates hazards that can injure or sicken workers?", "OSHA"],
+  ["custom-143", "Organizations & policy / Policy & reporting", "What international agreement requires countries to detect and report certain public health threats that could spread across borders?", "International Health Regulations"],
+  ["custom-144", "Lab methods / Diagnostic tests", "A laboratory’s negative control produces a positive result during a testing run. What problem should investigators suspect?", "Contamination"],
+  ["custom-145", "Lab methods / Diagnostic tests", "A known positive control fails to produce a signal in a diagnostic test run. What does this suggest about the run?", "Assay failure"],
+  ["custom-146", "Immunity & vaccines / Vaccines & trials", "In a study, 8% of unvaccinated people become ill compared with 2% of vaccinated people. What is the estimated vaccine effectiveness?", "75%"]
 ]
