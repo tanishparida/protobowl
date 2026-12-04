@@ -1,0 +1,2298 @@
+[
+  [
+    "focus-0001",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: attributing another person's behavior to personality while explaining one's own behavior by circumstances?",
+    "Actor-observer bias",
+    "2"
+  ],
+  [
+    "focus-0002",
+    "Bias & confounding / Selection & information bias",
+    "An evaluator calls a participant careless but explains their own identical mistake as a result of confusing instructions. What bias or effect does this illustrate?",
+    "Actor-observer bias",
+    "3"
+  ],
+  [
+    "focus-0003",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: a tendency to agree with survey statements regardless of their content?",
+    "Agreement bias",
+    "2"
+  ],
+  [
+    "focus-0004",
+    "Bias & confounding / Selection & information bias",
+    "A yes-or-no survey respondent marks yes for nearly every statement, including contradictory ones. What bias or effect does this illustrate?",
+    "Agreement bias",
+    "3"
+  ],
+  [
+    "focus-0005",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: systematic differences in assigning participants to intervention groups?",
+    "Allocation bias",
+    "2"
+  ],
+  [
+    "focus-0006",
+    "Bias & confounding / Selection & information bias",
+    "Clinicians who know prognosis steer healthier patients into the new-treatment arm before assignment. What bias or effect does this illustrate?",
+    "Allocation bias",
+    "3"
+  ],
+  [
+    "focus-0007",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: giving too much weight to the first information received?",
+    "Anchoring bias",
+    "2"
+  ],
+  [
+    "focus-0008",
+    "Bias & confounding / Selection & information bias",
+    "An investigator keeps interpreting later evidence around the first suspected food source. What bias or effect does this illustrate?",
+    "Anchoring bias",
+    "3"
+  ],
+  [
+    "focus-0009",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: distortion caused when loss to follow-up differs between study groups?",
+    "Attrition bias",
+    "2"
+  ],
+  [
+    "focus-0010",
+    "Bias & confounding / Selection & information bias",
+    "Participants with severe side effects leave the treatment group more often than the comparison group. What bias or effect does this illustrate?",
+    "Attrition bias",
+    "3"
+  ],
+  [
+    "focus-0011",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: judging likelihood by how easily examples come to mind?",
+    "Availability bias",
+    "2"
+  ],
+  [
+    "focus-0012",
+    "Bias & confounding / Selection & information bias",
+    "After seeing a dramatic news story, a clinician overestimates how common that rare infection is. What bias or effect does this illustrate?",
+    "Availability bias",
+    "3"
+  ],
+  [
+    "focus-0013",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: a systematic shortcut in thinking that can distort judgment?",
+    "Cognitive bias",
+    "2"
+  ],
+  [
+    "focus-0014",
+    "Bias & confounding / Selection & information bias",
+    "An investigator relies on an intuitive first impression instead of weighing all available evidence. What bias or effect does this illustrate?",
+    "Cognitive bias",
+    "3"
+  ],
+  [
+    "focus-0015",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: the sense that a recently learned concept suddenly appears everywhere?",
+    "Baader-Meinhof illusion",
+    "2"
+  ],
+  [
+    "focus-0016",
+    "Bias & confounding / Selection & information bias",
+    "After learning a new disease name, a student feels that every news story now mentions it. What bias or effect does this illustrate?",
+    "Baader-Meinhof illusion",
+    "3"
+  ],
+  [
+    "focus-0017",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: ignoring how common a condition is when interpreting a test result?",
+    "Base-rate fallacy",
+    "2"
+  ],
+  [
+    "focus-0018",
+    "Bias & confounding / Selection & information bias",
+    "A student treats a positive screening result as proof of disease even though the disease is very rare. What bias or effect does this illustrate?",
+    "Base-rate fallacy",
+    "3"
+  ],
+  [
+    "focus-0019",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: selection distortion from using hospital patients as controls when admission relates to exposure and disease?",
+    "Berkson's bias",
+    "2"
+  ],
+  [
+    "focus-0020",
+    "Bias & confounding / Selection & information bias",
+    "A hospital case-control study uses controls admitted for illnesses associated with the suspected exposure. What bias or effect does this illustrate?",
+    "Berkson's bias",
+    "3"
+  ],
+  [
+    "focus-0021",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: treatment groups differ because clinicians direct patients by prognosis or severity?",
+    "Channeling bias",
+    "2"
+  ],
+  [
+    "focus-0022",
+    "Bias & confounding / Selection & information bias",
+    "Sicker patients are preferentially given the newer drug, making the drug group appear to fare worse. What bias or effect does this illustrate?",
+    "Channeling bias",
+    "3"
+  ],
+  [
+    "focus-0023",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: a comparison is distorted because historical controls come from a different time period?",
+    "Chronology bias",
+    "2"
+  ],
+  [
+    "focus-0024",
+    "Bias & confounding / Selection & information bias",
+    "A new program is compared with last decade's patients despite major changes in diagnosis and care. What bias or effect does this illustrate?",
+    "Chronology bias",
+    "3"
+  ],
+  [
+    "focus-0025",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: bias created by conditioning on a factor caused by both exposure and outcome?",
+    "Collider bias",
+    "2"
+  ],
+  [
+    "focus-0026",
+    "Bias & confounding / Selection & information bias",
+    "Researchers restrict analysis to hospitalized people when both the exposure and disease can cause admission. What bias or effect does this illustrate?",
+    "Collider bias",
+    "3"
+  ],
+  [
+    "focus-0027",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: seeking evidence that supports a belief while discounting conflicting evidence?",
+    "Confirmation bias",
+    "2"
+  ],
+  [
+    "focus-0028",
+    "Bias & confounding / Selection & information bias",
+    "An outbreak investigator interviews only people who ate at the restaurant already suspected. What bias or effect does this illustrate?",
+    "Confirmation bias",
+    "3"
+  ],
+  [
+    "focus-0029",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: withholding criticism or negative feedback to avoid offending the interviewer?",
+    "Courtesy bias",
+    "2"
+  ],
+  [
+    "focus-0030",
+    "Bias & confounding / Selection & information bias",
+    "Patients tell a familiar clinician that the clinic was helpful despite serious problems. What bias or effect does this illustrate?",
+    "Courtesy bias",
+    "3"
+  ],
+  [
+    "focus-0031",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: participants change answers or behavior after guessing the study's purpose?",
+    "Demand-characteristics bias",
+    "2"
+  ],
+  [
+    "focus-0032",
+    "Bias & confounding / Selection & information bias",
+    "Volunteers report fewer snacks after realizing the study is testing a healthy-eating message. What bias or effect does this illustrate?",
+    "Demand-characteristics bias",
+    "3"
+  ],
+  [
+    "focus-0033",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: outcome ascertainment differs between comparison groups?",
+    "Detection bias",
+    "2"
+  ],
+  [
+    "focus-0034",
+    "Bias & confounding / Selection & information bias",
+    "One exposure group receives frequent scans, so more small tumors are found there. What bias or effect does this illustrate?",
+    "Detection bias",
+    "3"
+  ],
+  [
+    "focus-0035",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: classification errors occur at different rates across comparison groups?",
+    "Differential misclassification",
+    "2"
+  ],
+  [
+    "focus-0036",
+    "Bias & confounding / Selection & information bias",
+    "Cases receive detailed exposure interviews while controls receive a brief questionnaire. What bias or effect does this illustrate?",
+    "Differential misclassification",
+    "3"
+  ],
+  [
+    "focus-0037",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: repeatedly searching data for a significant result and selectively highlighting it?",
+    "Dredging",
+    "2"
+  ],
+  [
+    "focus-0038",
+    "Bias & confounding / Selection & information bias",
+    "A researcher tests dozens of outcomes and publishes only the one with a small p-value. What bias or effect does this illustrate?",
+    "Dredging",
+    "3"
+  ],
+  [
+    "focus-0039",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: applying a group-level association to individual people?",
+    "Ecological fallacy",
+    "2"
+  ],
+  [
+    "focus-0040",
+    "Bias & confounding / Selection & information bias",
+    "A county with high soda sales has high diabetes rates, so an analyst assumes soda drinkers are the affected individuals. What bias or effect does this illustrate?",
+    "Ecological fallacy",
+    "3"
+  ],
+  [
+    "focus-0041",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: systematic error from leaving eligible members of a population out of a study?",
+    "Exclusion bias",
+    "2"
+  ],
+  [
+    "focus-0042",
+    "Bias & confounding / Selection & information bias",
+    "A workplace health survey omits night-shift workers, whose exposures differ from day workers. What bias or effect does this illustrate?",
+    "Exclusion bias",
+    "3"
+  ],
+  [
+    "focus-0043",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: a tendency to choose the most extreme response options?",
+    "Extreme-response bias",
+    "2"
+  ],
+  [
+    "focus-0044",
+    "Bias & confounding / Selection & information bias",
+    "A survey participant repeatedly selects the strongest agreement or disagreement choice. What bias or effect does this illustrate?",
+    "Extreme-response bias",
+    "3"
+  ],
+  [
+    "focus-0045",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: a decision changes because equivalent information is worded or presented differently?",
+    "Framing effect",
+    "2"
+  ],
+  [
+    "focus-0046",
+    "Bias & confounding / Selection & information bias",
+    "Vaccine uptake differs when the same outcome is described as lives saved versus deaths prevented. What bias or effect does this illustrate?",
+    "Framing effect",
+    "3"
+  ],
+  [
+    "focus-0047",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: lower expectations contribute to poorer performance?",
+    "Golem effect",
+    "2"
+  ],
+  [
+    "focus-0048",
+    "Bias & confounding / Selection & information bias",
+    "A supervisor expects a trainee to struggle and gives them less challenging practice, after which their performance declines. What bias or effect does this illustrate?",
+    "Golem effect",
+    "3"
+  ],
+  [
+    "focus-0049",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: one positive impression influences judgments about unrelated traits?",
+    "Halo effect",
+    "2"
+  ],
+  [
+    "focus-0050",
+    "Bias & confounding / Selection & information bias",
+    "A reviewer rates every part of a clinician's work highly because the clinician is charismatic. What bias or effect does this illustrate?",
+    "Halo effect",
+    "3"
+  ],
+  [
+    "focus-0051",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: people alter behavior because they know they are being observed?",
+    "Hawthorne effect",
+    "2"
+  ],
+  [
+    "focus-0052",
+    "Bias & confounding / Selection & information bias",
+    "Workers wash their hands more often during a visible observation week than usual. What bias or effect does this illustrate?",
+    "Hawthorne effect",
+    "3"
+  ],
+  [
+    "focus-0053",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: health-conscious volunteers differ from people who do not enroll?",
+    "Healthy-user bias",
+    "2"
+  ],
+  [
+    "focus-0054",
+    "Bias & confounding / Selection & information bias",
+    "People who choose a nutrition study exercise more and smoke less than nonparticipants. What bias or effect does this illustrate?",
+    "Healthy-user bias",
+    "3"
+  ],
+  [
+    "focus-0055",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: employed people are healthier on average than the general population?",
+    "Healthy-worker effect",
+    "2"
+  ],
+  [
+    "focus-0056",
+    "Bias & confounding / Selection & information bias",
+    "A factory workforce has lower overall mortality than the public, partly because seriously ill people are less likely to be employed. What bias or effect does this illustrate?",
+    "Healthy-worker effect",
+    "3"
+  ],
+  [
+    "focus-0057",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: a period during which an outcome cannot occur is incorrectly credited to a treatment?",
+    "Immortal-time bias",
+    "2"
+  ],
+  [
+    "focus-0058",
+    "Bias & confounding / Selection & information bias",
+    "To enter the treated group, patients must survive until a later prescription date, inflating apparent survival. What bias or effect does this illustrate?",
+    "Immortal-time bias",
+    "3"
+  ],
+  [
+    "focus-0059",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: systematic error in measuring exposure, outcome, or other study information?",
+    "Information bias",
+    "2"
+  ],
+  [
+    "focus-0060",
+    "Bias & confounding / Selection & information bias",
+    "Cases and controls provide inaccurate exposure histories because interviews are conducted inconsistently. What bias or effect does this illustrate?",
+    "Information bias",
+    "3"
+  ],
+  [
+    "focus-0061",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: an interviewer probes one group more thoroughly than another?",
+    "Interviewer bias",
+    "2"
+  ],
+  [
+    "focus-0062",
+    "Bias & confounding / Selection & information bias",
+    "An interviewer asks disease cases many follow-up questions about pesticides but does not probe controls. What bias or effect does this illustrate?",
+    "Interviewer bias",
+    "3"
+  ],
+  [
+    "focus-0063",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: a comparison group changes behavior to compensate for being a control?",
+    "John Henry effect",
+    "2"
+  ],
+  [
+    "focus-0064",
+    "Bias & confounding / Selection & information bias",
+    "Students in the untreated classroom study harder after learning another class received a tutoring program. What bias or effect does this illustrate?",
+    "John Henry effect",
+    "3"
+  ],
+  [
+    "focus-0065",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: earlier diagnosis lengthens measured survival without delaying death?",
+    "Lead-time bias",
+    "2"
+  ],
+  [
+    "focus-0066",
+    "Bias & confounding / Selection & information bias",
+    "Screen-detected patients appear to survive longer from diagnosis even though they die at the same age. What bias or effect does this illustrate?",
+    "Lead-time bias",
+    "3"
+  ],
+  [
+    "focus-0067",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: screening preferentially detects slower-progressing cases?",
+    "Length-time bias",
+    "2"
+  ],
+  [
+    "focus-0068",
+    "Bias & confounding / Selection & information bias",
+    "A screening program finds many indolent tumors but misses fast-growing tumors that arise between screens. What bias or effect does this illustrate?",
+    "Length-time bias",
+    "3"
+  ],
+  [
+    "focus-0069",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: uneven news coverage changes what events or cases are noticed or reported?",
+    "Media bias",
+    "2"
+  ],
+  [
+    "focus-0070",
+    "Bias & confounding / Selection & information bias",
+    "A heavily publicized cluster is reported more often than an equally large cluster elsewhere. What bias or effect does this illustrate?",
+    "Media bias",
+    "3"
+  ],
+  [
+    "focus-0071",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: a variable on the causal pathway from exposure to outcome?",
+    "Mediator",
+    "2"
+  ],
+  [
+    "focus-0072",
+    "Bias & confounding / Selection & information bias",
+    "A chemical exposure raises blood pressure, which then contributes to stroke; blood pressure is the pathway variable. What bias or effect does this illustrate?",
+    "Mediator",
+    "3"
+  ],
+  [
+    "focus-0073",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: an apparent exposure-disease link is suspected because another factor produces a similar disease pattern?",
+    "Mimicry bias",
+    "2"
+  ],
+  [
+    "focus-0074",
+    "Bias & confounding / Selection & information bias",
+    "A cluster resembles a known exposure-related illness, leading investigators to attribute it to that exposure before evidence is collected. What bias or effect does this illustrate?",
+    "Mimicry bias",
+    "3"
+  ],
+  [
+    "focus-0075",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: assigning a person or event to the wrong exposure or outcome category?",
+    "Misclassification",
+    "2"
+  ],
+  [
+    "focus-0076",
+    "Bias & confounding / Selection & information bias",
+    "A registry labels some uninfected people as cases and some infected people as non-cases. What bias or effect does this illustrate?",
+    "Misclassification",
+    "3"
+  ],
+  [
+    "focus-0077",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: prevalence-incidence selection bias caused by missing people who died, recovered, or were missed before sampling?",
+    "Neyman bias",
+    "2"
+  ],
+  [
+    "focus-0078",
+    "Bias & confounding / Selection & information bias",
+    "A study of current cases excludes rapidly fatal cases, distorting the exposure-disease association. What bias or effect does this illustrate?",
+    "Neyman bias",
+    "3"
+  ],
+  [
+    "focus-0079",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: classification error occurs at similar rates in the groups being compared?",
+    "Nondifferential misclassification",
+    "2"
+  ],
+  [
+    "focus-0080",
+    "Bias & confounding / Selection & information bias",
+    "Exposure histories are imprecise to the same degree for cases and controls. What bias or effect does this illustrate?",
+    "Nondifferential misclassification",
+    "3"
+  ],
+  [
+    "focus-0081",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: survey respondents differ systematically from people who do not respond?",
+    "Nonresponse bias",
+    "2"
+  ],
+  [
+    "focus-0082",
+    "Bias & confounding / Selection & information bias",
+    "People with the most severe symptoms are least likely to return the follow-up questionnaire. What bias or effect does this illustrate?",
+    "Nonresponse bias",
+    "3"
+  ],
+  [
+    "focus-0083",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: the act of observing changes the behavior or measurement being recorded?",
+    "Observation bias",
+    "2"
+  ],
+  [
+    "focus-0084",
+    "Bias & confounding / Selection & information bias",
+    "Food handlers alter their routines while an inspector is visibly watching. What bias or effect does this illustrate?",
+    "Observation bias",
+    "3"
+  ],
+  [
+    "focus-0085",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: an observer's expectations influence how observations are recorded or interpreted?",
+    "Observer bias",
+    "2"
+  ],
+  [
+    "focus-0086",
+    "Bias & confounding / Selection & information bias",
+    "A reviewer who expects a treatment to work rates ambiguous symptoms as improved more often in that group. What bias or effect does this illustrate?",
+    "Observer bias",
+    "3"
+  ],
+  [
+    "focus-0087",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: a preference for inaction makes harmful omissions seem safer than comparable actions?",
+    "Omission bias",
+    "2"
+  ],
+  [
+    "focus-0088",
+    "Bias & confounding / Selection & information bias",
+    "A decision-maker gives more weight to vaccine side effects than to illness caused by choosing no vaccination. What bias or effect does this illustrate?",
+    "Omission bias",
+    "3"
+  ],
+  [
+    "focus-0089",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: repeated interviews or measurements change responses through fatigue or practice?",
+    "Panel effect",
+    "2"
+  ],
+  [
+    "focus-0090",
+    "Bias & confounding / Selection & information bias",
+    "Participants give less careful answers after completing the same long survey every week. What bias or effect does this illustrate?",
+    "Panel effect",
+    "3"
+  ],
+  [
+    "focus-0091",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: groups receive different care or attention beyond the intervention being studied?",
+    "Performance bias",
+    "2"
+  ],
+  [
+    "focus-0092",
+    "Bias & confounding / Selection & information bias",
+    "Knowing the assignment, staff provide more supportive visits to the new-treatment group. What bias or effect does this illustrate?",
+    "Performance bias",
+    "3"
+  ],
+  [
+    "focus-0093",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: higher expectations contribute to improved performance?",
+    "Pygmalion effect",
+    "2"
+  ],
+  [
+    "focus-0094",
+    "Bias & confounding / Selection & information bias",
+    "A mentor expects a trainee to excel and offers extra coaching, followed by better results. What bias or effect does this illustrate?",
+    "Pygmalion effect",
+    "3"
+  ],
+  [
+    "focus-0095",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: earlier survey questions influence answers to later questions?",
+    "Question-order bias",
+    "2"
+  ],
+  [
+    "focus-0096",
+    "Bias & confounding / Selection & information bias",
+    "Asking about a frightening outbreak before asking about risk makes respondents rate their symptoms as more severe. What bias or effect does this illustrate?",
+    "Question-order bias",
+    "3"
+  ],
+  [
+    "focus-0097",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: studies with certain results are more likely to be published?",
+    "Publication bias",
+    "2"
+  ],
+  [
+    "focus-0098",
+    "Bias & confounding / Selection & information bias",
+    "Small studies with positive findings appear in journals while similar null studies remain unseen. What bias or effect does this illustrate?",
+    "Publication bias",
+    "3"
+  ],
+  [
+    "focus-0099",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: an investigator's expectations influence study design, data collection, or interpretation?",
+    "Researcher bias",
+    "2"
+  ],
+  [
+    "focus-0100",
+    "Bias & confounding / Selection & information bias",
+    "A researcher records ambiguous outcomes more favorably after learning which group received the intervention. What bias or effect does this illustrate?",
+    "Researcher bias",
+    "3"
+  ],
+  [
+    "focus-0101",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: self-reported answers differ systematically from the truth?",
+    "Response bias",
+    "2"
+  ],
+  [
+    "focus-0102",
+    "Bias & confounding / Selection & information bias",
+    "Participants understate alcohol use on a health questionnaire. What bias or effect does this illustrate?",
+    "Response bias",
+    "3"
+  ],
+  [
+    "focus-0103",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: the method of selecting a sample makes it unrepresentative of the target population?",
+    "Sampling bias",
+    "2"
+  ],
+  [
+    "focus-0104",
+    "Bias & confounding / Selection & information bias",
+    "A poll recruits only people who call a radio station, then claims to represent all residents. What bias or effect does this illustrate?",
+    "Sampling bias",
+    "3"
+  ],
+  [
+    "focus-0105",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: systematic error caused by how people enter, remain in, or are selected for a study?",
+    "Selection bias",
+    "2"
+  ],
+  [
+    "focus-0106",
+    "Bias & confounding / Selection & information bias",
+    "People with both the exposure and illness are more likely to enroll than other eligible residents. What bias or effect does this illustrate?",
+    "Selection bias",
+    "3"
+  ],
+  [
+    "focus-0107",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: respondents give answers they think will be viewed favorably?",
+    "Social-desirability bias",
+    "2"
+  ],
+  [
+    "focus-0108",
+    "Bias & confounding / Selection & information bias",
+    "Students report more exercise than they actually do because they think the researcher approves. What bias or effect does this illustrate?",
+    "Social-desirability bias",
+    "3"
+  ],
+  [
+    "focus-0109",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: conclusions are drawn from those who remain visible while failures are overlooked?",
+    "Survivorship bias",
+    "2"
+  ],
+  [
+    "focus-0110",
+    "Bias & confounding / Selection & information bias",
+    "A review of successful startups ignores companies that closed before the survey. What bias or effect does this illustrate?",
+    "Survivorship bias",
+    "3"
+  ],
+  [
+    "focus-0111",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: unequal loss to follow-up makes the remaining study groups no longer comparable?",
+    "Transfer bias",
+    "2"
+  ],
+  [
+    "focus-0112",
+    "Bias & confounding / Selection & information bias",
+    "More high-risk patients leave one cohort, so its remaining participants appear healthier. What bias or effect does this illustrate?",
+    "Transfer bias",
+    "3"
+  ],
+  [
+    "focus-0113",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: a sampling frame misses part of the target population?",
+    "Undercoverage bias",
+    "2"
+  ],
+  [
+    "focus-0114",
+    "Bias & confounding / Selection & information bias",
+    "An online-only survey excludes residents without reliable internet access. What bias or effect does this illustrate?",
+    "Undercoverage bias",
+    "3"
+  ],
+  [
+    "focus-0115",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: people who choose to participate differ from those who do not?",
+    "Volunteer bias",
+    "2"
+  ],
+  [
+    "focus-0116",
+    "Bias & confounding / Selection & information bias",
+    "People especially concerned about air pollution are more likely to join an exposure study. What bias or effect does this illustrate?",
+    "Volunteer bias",
+    "3"
+  ],
+  [
+    "focus-0117",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: a trend reverses or disappears after data from subgroups are combined?",
+    "Simpson's paradox",
+    "2"
+  ],
+  [
+    "focus-0118",
+    "Bias & confounding / Selection & information bias",
+    "A treatment looks better in each hospital separately but worse overall because patient severity differs by hospital. What bias or effect does this illustrate?",
+    "Simpson's paradox",
+    "3"
+  ],
+  [
+    "focus-0119",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: a third factor related to both exposure and outcome distorts their association?",
+    "Confounding",
+    "2"
+  ],
+  [
+    "focus-0120",
+    "Bias & confounding / Selection & information bias",
+    "Coffee drinking appears linked to lung cancer because smoking is more common among coffee drinkers. What bias or effect does this illustrate?",
+    "Confounding",
+    "3"
+  ],
+  [
+    "focus-0121",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: a third variable associated with exposure and outcome that is not on the causal pathway?",
+    "Confounder",
+    "2"
+  ],
+  [
+    "focus-0122",
+    "Bias & confounding / Selection & information bias",
+    "Age is related to both a medication's use and heart disease but is not caused by the medication. What bias or effect does this illustrate?",
+    "Confounder",
+    "3"
+  ],
+  [
+    "focus-0123",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: cases and controls remember or report past exposures differently?",
+    "Recall bias",
+    "2"
+  ],
+  [
+    "focus-0124",
+    "Bias & confounding / Selection & information bias",
+    "People with food poisoning search their memories for a meal more intensely than healthy controls. What bias or effect does this illustrate?",
+    "Recall bias",
+    "3"
+  ],
+  [
+    "focus-0125",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: more intensive monitoring in one group finds more cases even when true risk is similar?",
+    "Surveillance bias",
+    "2"
+  ],
+  [
+    "focus-0126",
+    "Bias & confounding / Selection & information bias",
+    "One neighborhood receives extra screening, so its recorded disease rate rises relative to nearby areas. What bias or effect does this illustrate?",
+    "Surveillance bias",
+    "3"
+  ],
+  [
+    "focus-0127",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: study participants selectively reveal or suppress information?",
+    "Reporting bias",
+    "2"
+  ],
+  [
+    "focus-0128",
+    "Bias & confounding / Selection & information bias",
+    "A respondent omits medication use that they think will be criticized. What bias or effect does this illustrate?",
+    "Reporting bias",
+    "3"
+  ],
+  [
+    "focus-0129",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: people with rapidly severe disease are less likely to survive long enough to be enrolled?",
+    "Late-look bias",
+    "2"
+  ],
+  [
+    "focus-0130",
+    "Bias & confounding / Selection & information bias",
+    "A study of patients seen weeks after onset misses the sickest people who died earlier. What bias or effect does this illustrate?",
+    "Late-look bias",
+    "3"
+  ],
+  [
+    "focus-0131",
+    "Bias & confounding / Selection & information bias",
+    "Which bias or effect describes this pattern: the exposure-outcome association truly differs across levels of a third factor?",
+    "Effect modification",
+    "2"
+  ],
+  [
+    "focus-0132",
+    "Bias & confounding / Selection & information bias",
+    "A vaccine provides stronger protection in children than adults, so results are reported by age group. What bias or effect does this illustrate?",
+    "Effect modification",
+    "3"
+  ],
+  [
+    "focus-0133",
+    "Bias & confounding / Selection & information bias",
+    "What is the name for the feeling that a newly learned word suddenly appears everywhere?",
+    "Baader-Meinhof bias|Frequency illusion",
+    "2"
+  ],
+  [
+    "focus-0134",
+    "Bias & confounding / Selection & information bias",
+    "After studying one pathogen, a student starts noticing its name in unrelated news stories and thinks it has suddenly become common. What is this effect?",
+    "Baader-Meinhof bias|Frequency illusion",
+    "3"
+  ],
+  [
+    "focus-0135",
+    "Bias & confounding / Confounding & effect modification",
+    "When two exposures combine to produce a larger biological effect than either alone, what is that interaction called?",
+    "Synergistic effect",
+    "2"
+  ],
+  [
+    "focus-0136",
+    "Bias & confounding / Confounding & effect modification",
+    "A chemical's effect becomes stronger when a second substance is present. What kind of combined effect is this?",
+    "Synergistic effect",
+    "3"
+  ],
+  [
+    "focus-0137",
+    "Surveillance / Surveillance methods",
+    "What surveillance approach is described? A health department repeatedly contacts clinics to ask whether they saw new cases.",
+    "Active surveillance",
+    "2"
+  ],
+  [
+    "focus-0138",
+    "Surveillance / Surveillance methods",
+    "A health agency uses this approach: a health department repeatedly contacts clinics to ask whether they saw new cases. Name the approach.",
+    "Active surveillance",
+    "3"
+  ],
+  [
+    "focus-0139",
+    "Surveillance / Surveillance methods",
+    "What surveillance approach is described? Clinicians and laboratories submit routine case reports without being prompted.",
+    "Passive surveillance",
+    "2"
+  ],
+  [
+    "focus-0140",
+    "Surveillance / Surveillance methods",
+    "A health agency uses this approach: clinicians and laboratories submit routine case reports without being prompted. Name the approach.",
+    "Passive surveillance",
+    "3"
+  ],
+  [
+    "focus-0141",
+    "Surveillance / Surveillance methods",
+    "What surveillance approach is described? A small set of selected clinics reports cases to track trends in a wider area.",
+    "Sentinel surveillance",
+    "2"
+  ],
+  [
+    "focus-0142",
+    "Surveillance / Surveillance methods",
+    "A health agency uses this approach: a small set of selected clinics reports cases to track trends in a wider area. Name the approach.",
+    "Sentinel surveillance",
+    "3"
+  ],
+  [
+    "focus-0143",
+    "Surveillance / Surveillance methods",
+    "What surveillance approach is described? Emergency-department symptom data are monitored before diagnoses are confirmed.",
+    "Syndromic surveillance",
+    "2"
+  ],
+  [
+    "focus-0144",
+    "Surveillance / Surveillance methods",
+    "A health agency uses this approach: emergency-department symptom data are monitored before diagnoses are confirmed. Name the approach.",
+    "Syndromic surveillance",
+    "3"
+  ],
+  [
+    "focus-0145",
+    "Surveillance / Surveillance methods",
+    "What surveillance approach is described? A nurse monitors exposed workers for early signs of illness.",
+    "Medical surveillance",
+    "2"
+  ],
+  [
+    "focus-0146",
+    "Surveillance / Surveillance methods",
+    "A health agency uses this approach: a nurse monitors exposed workers for early signs of illness. Name the approach.",
+    "Medical surveillance",
+    "3"
+  ],
+  [
+    "focus-0147",
+    "Surveillance / Surveillance methods",
+    "What surveillance approach is described? A public-health program tracks infections reported by diagnostic laboratories.",
+    "Laboratory-based surveillance",
+    "2"
+  ],
+  [
+    "focus-0148",
+    "Surveillance / Surveillance methods",
+    "A health agency uses this approach: a public-health program tracks infections reported by diagnostic laboratories. Name the approach.",
+    "Laboratory-based surveillance",
+    "3"
+  ],
+  [
+    "focus-0149",
+    "Surveillance / Surveillance methods",
+    "What surveillance approach is described? A reporting system records detailed information on each individual case.",
+    "Case-based surveillance",
+    "2"
+  ],
+  [
+    "focus-0150",
+    "Surveillance / Surveillance methods",
+    "A health agency uses this approach: a reporting system records detailed information on each individual case. Name the approach.",
+    "Case-based surveillance",
+    "3"
+  ],
+  [
+    "focus-0151",
+    "Surveillance / Surveillance methods",
+    "What surveillance approach is described? Unstructured reports, rumors, or media signals are screened for possible health threats.",
+    "Event-based surveillance",
+    "2"
+  ],
+  [
+    "focus-0152",
+    "Surveillance / Surveillance methods",
+    "A health agency uses this approach: unstructured reports, rumors, or media signals are screened for possible health threats. Name the approach.",
+    "Event-based surveillance",
+    "3"
+  ],
+  [
+    "focus-0153",
+    "Surveillance / Surveillance methods",
+    "What surveillance approach is described? Repeated surveys track behaviors such as smoking or physical inactivity.",
+    "Risk-factor surveillance",
+    "2"
+  ],
+  [
+    "focus-0154",
+    "Surveillance / Surveillance methods",
+    "A health agency uses this approach: repeated surveys track behaviors such as smoking or physical inactivity. Name the approach.",
+    "Risk-factor surveillance",
+    "3"
+  ],
+  [
+    "focus-0155",
+    "Surveillance / Surveillance methods",
+    "What surveillance approach is described? Each reporting site submits a report even when it has no cases.",
+    "Zero reporting",
+    "2"
+  ],
+  [
+    "focus-0156",
+    "Surveillance / Surveillance methods",
+    "A health agency uses this approach: each reporting site submits a report even when it has no cases. Name the approach.",
+    "Zero reporting",
+    "3"
+  ],
+  [
+    "focus-0157",
+    "Surveillance / Surveillance methods",
+    "What surveillance approach is described? A condition that providers are legally required to report to public health.",
+    "Notifiable disease",
+    "2"
+  ],
+  [
+    "focus-0158",
+    "Surveillance / Surveillance methods",
+    "A health agency uses this approach: a condition that providers are legally required to report to public health. Name the approach.",
+    "Notifiable disease",
+    "3"
+  ],
+  [
+    "focus-0159",
+    "Surveillance / Surveillance methods",
+    "What surveillance approach is described? A condition that must be reported under a jurisdiction's rules.",
+    "Reportable disease",
+    "2"
+  ],
+  [
+    "focus-0160",
+    "Surveillance / Surveillance methods",
+    "A health agency uses this approach: a condition that must be reported under a jurisdiction's rules. Name the approach.",
+    "Reportable disease",
+    "3"
+  ],
+  [
+    "focus-0161",
+    "Surveillance / Surveillance methods",
+    "What surveillance approach is described? A summary of local pathogen susceptibility results used to track resistance.",
+    "Antibiogram",
+    "2"
+  ],
+  [
+    "focus-0162",
+    "Surveillance / Surveillance methods",
+    "A health agency uses this approach: a summary of local pathogen susceptibility results used to track resistance. Name the approach.",
+    "Antibiogram",
+    "3"
+  ],
+  [
+    "focus-0163",
+    "Surveillance / Reporting & monitoring",
+    "Which surveillance analysis step or measure is described? Before counting cases, investigators define the clinical and time-place-person criteria that qualify someone.",
+    "Case definition",
+    "2"
+  ],
+  [
+    "focus-0164",
+    "Surveillance / Reporting & monitoring",
+    "In a surveillance review, an analyst does this: before counting cases, investigators define the clinical and time-place-person criteria that qualify someone. Name the step or measure.",
+    "Case definition",
+    "3"
+  ],
+  [
+    "focus-0165",
+    "Surveillance / Reporting & monitoring",
+    "Which surveillance analysis step or measure is described? Clinics and laboratories submit the agreed case information to the health department.",
+    "Data collection",
+    "2"
+  ],
+  [
+    "focus-0166",
+    "Surveillance / Reporting & monitoring",
+    "In a surveillance review, an analyst does this: clinics and laboratories submit the agreed case information to the health department. Name the step or measure.",
+    "Data collection",
+    "3"
+  ],
+  [
+    "focus-0167",
+    "Surveillance / Reporting & monitoring",
+    "Which surveillance analysis step or measure is described? Analysts resolve duplicate records, missing dates, and inconsistent codes before summarizing reports.",
+    "Data cleaning",
+    "2"
+  ],
+  [
+    "focus-0168",
+    "Surveillance / Reporting & monitoring",
+    "In a surveillance review, an analyst does this: analysts resolve duplicate records, missing dates, and inconsistent codes before summarizing reports. Name the step or measure.",
+    "Data cleaning",
+    "3"
+  ],
+  [
+    "focus-0169",
+    "Surveillance / Reporting & monitoring",
+    "Which surveillance analysis step or measure is described? Investigators describe who is affected, where cases live, and when illness began.",
+    "Person-place-time analysis",
+    "2"
+  ],
+  [
+    "focus-0170",
+    "Surveillance / Reporting & monitoring",
+    "In a surveillance review, an analyst does this: investigators describe who is affected, where cases live, and when illness began. Name the step or measure.",
+    "Person-place-time analysis",
+    "3"
+  ],
+  [
+    "focus-0171",
+    "Surveillance / Reporting & monitoring",
+    "Which surveillance analysis step or measure is described? To compare populations of different sizes, an analyst divides new cases by the population at risk.",
+    "Incidence rate",
+    "2"
+  ],
+  [
+    "focus-0172",
+    "Surveillance / Reporting & monitoring",
+    "In a surveillance review, an analyst does this: to compare populations of different sizes, an analyst divides new cases by the population at risk. Name the step or measure.",
+    "Incidence rate",
+    "3"
+  ],
+  [
+    "focus-0173",
+    "Surveillance / Reporting & monitoring",
+    "Which surveillance analysis step or measure is described? A rate cannot be interpreted without knowing the population that could have become a case.",
+    "Denominator",
+    "2"
+  ],
+  [
+    "focus-0174",
+    "Surveillance / Reporting & monitoring",
+    "In a surveillance review, an analyst does this: a rate cannot be interpreted without knowing the population that could have become a case. Name the step or measure.",
+    "Denominator",
+    "3"
+  ],
+  [
+    "focus-0175",
+    "Surveillance / Reporting & monitoring",
+    "Which surveillance analysis step or measure is described? Current reports are compared with the usual number expected for the same season and place.",
+    "Baseline comparison",
+    "2"
+  ],
+  [
+    "focus-0176",
+    "Surveillance / Reporting & monitoring",
+    "In a surveillance review, an analyst does this: current reports are compared with the usual number expected for the same season and place. Name the step or measure.",
+    "Baseline comparison",
+    "3"
+  ],
+  [
+    "focus-0177",
+    "Surveillance / Reporting & monitoring",
+    "Which surveillance analysis step or measure is described? Cases are plotted by date of onset to examine outbreak timing and pattern.",
+    "Epidemic curve",
+    "2"
+  ],
+  [
+    "focus-0178",
+    "Surveillance / Reporting & monitoring",
+    "In a surveillance review, an analyst does this: cases are plotted by date of onset to examine outbreak timing and pattern. Name the step or measure.",
+    "Epidemic curve",
+    "3"
+  ],
+  [
+    "focus-0179",
+    "Surveillance / Reporting & monitoring",
+    "Which surveillance analysis step or measure is described? A map marks each case location to reveal geographic clustering.",
+    "Spot map",
+    "2"
+  ],
+  [
+    "focus-0180",
+    "Surveillance / Reporting & monitoring",
+    "In a surveillance review, an analyst does this: a map marks each case location to reveal geographic clustering. Name the step or measure.",
+    "Spot map",
+    "3"
+  ],
+  [
+    "focus-0181",
+    "Surveillance / Reporting & monitoring",
+    "Which surveillance analysis step or measure is described? An overall rate is separated by age group to see whether risks differ.",
+    "Stratified analysis",
+    "2"
+  ],
+  [
+    "focus-0182",
+    "Surveillance / Reporting & monitoring",
+    "In a surveillance review, an analyst does this: an overall rate is separated by age group to see whether risks differ. Name the step or measure.",
+    "Stratified analysis",
+    "3"
+  ],
+  [
+    "focus-0183",
+    "Surveillance / Reporting & monitoring",
+    "Which surveillance analysis step or measure is described? Analysts check whether required fields or reporting sites are missing records.",
+    "Reporting completeness",
+    "2"
+  ],
+  [
+    "focus-0184",
+    "Surveillance / Reporting & monitoring",
+    "In a surveillance review, an analyst does this: analysts check whether required fields or reporting sites are missing records. Name the step or measure.",
+    "Reporting completeness",
+    "3"
+  ],
+  [
+    "focus-0185",
+    "Surveillance / Reporting & monitoring",
+    "Which surveillance analysis step or measure is described? A surveillance program evaluates how quickly reports arrive after illness begins.",
+    "Timeliness",
+    "2"
+  ],
+  [
+    "focus-0186",
+    "Surveillance / Reporting & monitoring",
+    "In a surveillance review, an analyst does this: a surveillance program evaluates how quickly reports arrive after illness begins. Name the step or measure.",
+    "Timeliness",
+    "3"
+  ],
+  [
+    "focus-0187",
+    "Surveillance / Reporting & monitoring",
+    "Which surveillance analysis step or measure is described? A system is assessed by what proportion of all true cases it detects.",
+    "Sensitivity",
+    "2"
+  ],
+  [
+    "focus-0188",
+    "Surveillance / Reporting & monitoring",
+    "In a surveillance review, an analyst does this: a system is assessed by what proportion of all true cases it detects. Name the step or measure.",
+    "Sensitivity",
+    "3"
+  ],
+  [
+    "focus-0189",
+    "Surveillance / Reporting & monitoring",
+    "Which surveillance analysis step or measure is described? A system is assessed by what proportion of its reported alerts are true cases.",
+    "Positive predictive value",
+    "2"
+  ],
+  [
+    "focus-0190",
+    "Surveillance / Reporting & monitoring",
+    "In a surveillance review, an analyst does this: a system is assessed by what proportion of its reported alerts are true cases. Name the step or measure.",
+    "Positive predictive value",
+    "3"
+  ],
+  [
+    "focus-0191",
+    "Surveillance / Reporting & monitoring",
+    "Which surveillance analysis step or measure is described? A health department shares interpreted findings with clinicians and decision-makers.",
+    "Data dissemination",
+    "2"
+  ],
+  [
+    "focus-0192",
+    "Surveillance / Reporting & monitoring",
+    "In a surveillance review, an analyst does this: a health department shares interpreted findings with clinicians and decision-makers. Name the step or measure.",
+    "Data dissemination",
+    "3"
+  ],
+  [
+    "focus-0193",
+    "Surveillance / Reporting & monitoring",
+    "Which surveillance analysis step or measure is described? Surveillance findings are used to guide control measures and prevent further illness.",
+    "Public health action",
+    "2"
+  ],
+  [
+    "focus-0194",
+    "Surveillance / Reporting & monitoring",
+    "In a surveillance review, an analyst does this: surveillance findings are used to guide control measures and prevent further illness. Name the step or measure.",
+    "Public health action",
+    "3"
+  ],
+  [
+    "focus-0195",
+    "Surveillance / Reporting & monitoring",
+    "Which surveillance analysis step or measure is described? Managers assess whether a reporting system is useful, timely, and acceptable.",
+    "System evaluation",
+    "2"
+  ],
+  [
+    "focus-0196",
+    "Surveillance / Reporting & monitoring",
+    "In a surveillance review, an analyst does this: managers assess whether a reporting system is useful, timely, and acceptable. Name the step or measure.",
+    "System evaluation",
+    "3"
+  ],
+  [
+    "focus-0197",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "Which Bradford Hill criterion is illustrated when a much higher disease risk among exposed people than unexposed people?",
+    "Strength",
+    "2"
+  ],
+  [
+    "focus-0198",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "Investigators observe that a much higher disease risk among exposed people than unexposed people. Which Bradford Hill criterion does this support?",
+    "Strength",
+    "3"
+  ],
+  [
+    "focus-0199",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "Which Bradford Hill criterion is illustrated when the same exposure-disease association appears in independent studies and populations?",
+    "Consistency",
+    "2"
+  ],
+  [
+    "focus-0200",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "Investigators observe that the same exposure-disease association appears in independent studies and populations. Which Bradford Hill criterion does this support?",
+    "Consistency",
+    "3"
+  ],
+  [
+    "focus-0201",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "Which Bradford Hill criterion is illustrated when one particular exposure is linked to one particular outcome?",
+    "Specificity",
+    "2"
+  ],
+  [
+    "focus-0202",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "Investigators observe that one particular exposure is linked to one particular outcome. Which Bradford Hill criterion does this support?",
+    "Specificity",
+    "3"
+  ],
+  [
+    "focus-0203",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "Which Bradford Hill criterion is illustrated when exposure occurs before the outcome develops?",
+    "Temporality",
+    "2"
+  ],
+  [
+    "focus-0204",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "Investigators observe that exposure occurs before the outcome develops. Which Bradford Hill criterion does this support?",
+    "Temporality",
+    "3"
+  ],
+  [
+    "focus-0205",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "Which Bradford Hill criterion is illustrated when disease risk rises as exposure dose or duration increases?",
+    "Biological gradient",
+    "2"
+  ],
+  [
+    "focus-0206",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "Investigators observe that disease risk rises as exposure dose or duration increases. Which Bradford Hill criterion does this support?",
+    "Biological gradient",
+    "3"
+  ],
+  [
+    "focus-0207",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "Which Bradford Hill criterion is illustrated when a proposed causal link fits a credible biological mechanism?",
+    "Plausibility",
+    "2"
+  ],
+  [
+    "focus-0208",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "Investigators observe that a proposed causal link fits a credible biological mechanism. Which Bradford Hill criterion does this support?",
+    "Plausibility",
+    "3"
+  ],
+  [
+    "focus-0209",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "Which Bradford Hill criterion is illustrated when the causal explanation fits established biology and the broader disease evidence?",
+    "Coherence",
+    "2"
+  ],
+  [
+    "focus-0210",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "Investigators observe that the causal explanation fits established biology and the broader disease evidence. Which Bradford Hill criterion does this support?",
+    "Coherence",
+    "3"
+  ],
+  [
+    "focus-0211",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "Which Bradford Hill criterion is illustrated when changing or removing an exposure changes disease occurrence?",
+    "Experiment",
+    "2"
+  ],
+  [
+    "focus-0212",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "Investigators observe that changing or removing an exposure changes disease occurrence. Which Bradford Hill criterion does this support?",
+    "Experiment",
+    "3"
+  ],
+  [
+    "focus-0213",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "Which Bradford Hill criterion is illustrated when a known similar causal relationship supports the proposed relationship?",
+    "Analogy",
+    "2"
+  ],
+  [
+    "focus-0214",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "Investigators observe that a known similar causal relationship supports the proposed relationship. Which Bradford Hill criterion does this support?",
+    "Analogy",
+    "3"
+  ],
+  [
+    "focus-0215",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which Koch postulate is represented when the suspected microorganism is found in people with the disease but not healthy controls?",
+    "Presence in cases",
+    "2"
+  ],
+  [
+    "focus-0216",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "An investigator finds that the suspected microorganism is found in people with the disease but not healthy controls. Name the postulate being tested.",
+    "Presence in cases",
+    "3"
+  ],
+  [
+    "focus-0217",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which Koch postulate is represented when the suspected agent is isolated from a case and grown separately from other organisms?",
+    "Pure culture",
+    "2"
+  ],
+  [
+    "focus-0218",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "An investigator finds that the suspected agent is isolated from a case and grown separately from other organisms. Name the postulate being tested.",
+    "Pure culture",
+    "3"
+  ],
+  [
+    "focus-0219",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which Koch postulate is represented when a cultured agent causes the same illness when introduced into a susceptible host?",
+    "Reproduction of disease",
+    "2"
+  ],
+  [
+    "focus-0220",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "An investigator finds that a cultured agent causes the same illness when introduced into a susceptible host. Name the postulate being tested.",
+    "Reproduction of disease",
+    "3"
+  ],
+  [
+    "focus-0221",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which Koch postulate is represented when the same agent is recovered again from the newly infected experimental host?",
+    "Re-isolation",
+    "2"
+  ],
+  [
+    "focus-0222",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "An investigator finds that the same agent is recovered again from the newly infected experimental host. Name the postulate being tested.",
+    "Re-isolation",
+    "3"
+  ],
+  [
+    "focus-0223",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which limitation of Koch's postulates is described? A pathogen is also found in healthy people who carry it without symptoms.",
+    "Asymptomatic carriers",
+    "2"
+  ],
+  [
+    "focus-0224",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Why might Koch's postulates fail here? A pathogen is also found in healthy people who carry it without symptoms.",
+    "Asymptomatic carriers",
+    "3"
+  ],
+  [
+    "focus-0225",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which limitation of Koch's postulates is described? A suspected pathogen cannot be grown in a pure laboratory culture.",
+    "Unculturable pathogens",
+    "2"
+  ],
+  [
+    "focus-0226",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Why might Koch's postulates fail here? A suspected pathogen cannot be grown in a pure laboratory culture.",
+    "Unculturable pathogens",
+    "3"
+  ],
+  [
+    "focus-0227",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which limitation of Koch's postulates is described? A human pathogen does not produce the same disease in available animal models.",
+    "Host specificity",
+    "2"
+  ],
+  [
+    "focus-0228",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Why might Koch's postulates fail here? A human pathogen does not produce the same disease in available animal models.",
+    "Host specificity",
+    "3"
+  ],
+  [
+    "focus-0229",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which limitation of Koch's postulates is described? Deliberately exposing a person to a dangerous pathogen would be unethical.",
+    "Ethical constraints",
+    "2"
+  ],
+  [
+    "focus-0230",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Why might Koch's postulates fail here? Deliberately exposing a person to a dangerous pathogen would be unethical.",
+    "Ethical constraints",
+    "3"
+  ],
+  [
+    "focus-0231",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which limitation of Koch's postulates is described? Several microorganisms together contribute to an illness, so one agent alone is insufficient.",
+    "Polymicrobial disease",
+    "2"
+  ],
+  [
+    "focus-0232",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Why might Koch's postulates fail here? Several microorganisms together contribute to an illness, so one agent alone is insufficient.",
+    "Polymicrobial disease",
+    "3"
+  ],
+  [
+    "focus-0233",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which limitation of Koch's postulates is described? A virus must replicate inside living cells rather than on ordinary artificial media.",
+    "Viral culture requirements",
+    "2"
+  ],
+  [
+    "focus-0234",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Why might Koch's postulates fail here? A virus must replicate inside living cells rather than on ordinary artificial media.",
+    "Viral culture requirements",
+    "3"
+  ],
+  [
+    "focus-0235",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which Evans postulate is illustrated when disease is more prevalent among people exposed to the suspected cause?",
+    "Prevalence comparison",
+    "2"
+  ],
+  [
+    "focus-0236",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "A causal investigation finds that disease is more prevalent among people exposed to the suspected cause. Name the Evans criterion.",
+    "Prevalence comparison",
+    "3"
+  ],
+  [
+    "focus-0237",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which Evans postulate is illustrated when the suspected exposure is more common in cases than controls after other risks are held constant?",
+    "Case-control exposure",
+    "2"
+  ],
+  [
+    "focus-0238",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "A causal investigation finds that the suspected exposure is more common in cases than controls after other risks are held constant. Name the Evans criterion.",
+    "Case-control exposure",
+    "3"
+  ],
+  [
+    "focus-0239",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which Evans postulate is illustrated when new disease occurs more often in exposed people followed over time?",
+    "Prospective incidence",
+    "2"
+  ],
+  [
+    "focus-0240",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "A causal investigation finds that new disease occurs more often in exposed people followed over time. Name the Evans criterion.",
+    "Prospective incidence",
+    "3"
+  ],
+  [
+    "focus-0241",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which Evans postulate is illustrated when disease follows exposure after a biologically reasonable incubation interval?",
+    "Incubation timing",
+    "2"
+  ],
+  [
+    "focus-0242",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "A causal investigation finds that disease follows exposure after a biologically reasonable incubation interval. Name the Evans criterion.",
+    "Incubation timing",
+    "3"
+  ],
+  [
+    "focus-0243",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which Evans postulate is illustrated when responses after exposure range along a biological gradient from mild to severe?",
+    "Host-response spectrum",
+    "2"
+  ],
+  [
+    "focus-0244",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "A causal investigation finds that responses after exposure range along a biological gradient from mild to severe. Name the Evans criterion.",
+    "Host-response spectrum",
+    "3"
+  ],
+  [
+    "focus-0245",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which Evans postulate is illustrated when a measurable antibody or other host response appears or increases after exposure?",
+    "Measurable host response",
+    "2"
+  ],
+  [
+    "focus-0246",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "A causal investigation finds that a measurable antibody or other host response appears or increases after exposure. Name the Evans criterion.",
+    "Measurable host response",
+    "3"
+  ],
+  [
+    "focus-0247",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which Evans postulate is illustrated when appropriately exposed experimental subjects develop disease more often than controls?",
+    "Experimental reproduction",
+    "2"
+  ],
+  [
+    "focus-0248",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "A causal investigation finds that appropriately exposed experimental subjects develop disease more often than controls. Name the Evans criterion.",
+    "Experimental reproduction",
+    "3"
+  ],
+  [
+    "focus-0249",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which Evans postulate is illustrated when removing the suspected cause is followed by reduced disease incidence?",
+    "Cause elimination",
+    "2"
+  ],
+  [
+    "focus-0250",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "A causal investigation finds that removing the suspected cause is followed by reduced disease incidence. Name the Evans criterion.",
+    "Cause elimination",
+    "3"
+  ],
+  [
+    "focus-0251",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which Evans postulate is illustrated when preventing or modifying the host response reduces disease expression?",
+    "Response modification",
+    "2"
+  ],
+  [
+    "focus-0252",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "A causal investigation finds that preventing or modifying the host response reduces disease expression. Name the Evans criterion.",
+    "Response modification",
+    "3"
+  ],
+  [
+    "focus-0253",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "Which Evans postulate is illustrated when the complete evidence makes biological and epidemiological sense?",
+    "Biological coherence",
+    "2"
+  ],
+  [
+    "focus-0254",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "A causal investigation finds that the complete evidence makes biological and epidemiological sense. Name the Evans criterion.",
+    "Biological coherence",
+    "3"
+  ],
+  [
+    "focus-0255",
+    "Prevention & natural history / Natural history",
+    "Which stage or interval of disease is described? A person is at risk but the disease process has not begun.",
+    "Stage of susceptibility",
+    "2"
+  ],
+  [
+    "focus-0256",
+    "Prevention & natural history / Natural history",
+    "A patient or investigator observes this: a person is at risk but the disease process has not begun. Name the stage or interval.",
+    "Stage of susceptibility",
+    "3"
+  ],
+  [
+    "focus-0257",
+    "Prevention & natural history / Natural history",
+    "Which stage or interval of disease is described? Disease has begun biologically, but signs and symptoms are not yet apparent.",
+    "Subclinical stage",
+    "2"
+  ],
+  [
+    "focus-0258",
+    "Prevention & natural history / Natural history",
+    "A patient or investigator observes this: disease has begun biologically, but signs and symptoms are not yet apparent. Name the stage or interval.",
+    "Subclinical stage",
+    "3"
+  ],
+  [
+    "focus-0259",
+    "Prevention & natural history / Natural history",
+    "Which stage or interval of disease is described? For an infectious disease, time from infection to first symptoms.",
+    "Incubation period",
+    "2"
+  ],
+  [
+    "focus-0260",
+    "Prevention & natural history / Natural history",
+    "A patient or investigator observes this: for an infectious disease, time from infection to first symptoms. Name the stage or interval.",
+    "Incubation period",
+    "3"
+  ],
+  [
+    "focus-0261",
+    "Prevention & natural history / Natural history",
+    "Which stage or interval of disease is described? For a chronic disease, time between exposure and detectable disease.",
+    "Latent period",
+    "2"
+  ],
+  [
+    "focus-0262",
+    "Prevention & natural history / Natural history",
+    "A patient or investigator observes this: for a chronic disease, time between exposure and detectable disease. Name the stage or interval.",
+    "Latent period",
+    "3"
+  ],
+  [
+    "focus-0263",
+    "Prevention & natural history / Natural history",
+    "Which stage or interval of disease is described? Early, vague symptoms appear before the characteristic illness.",
+    "Prodromal period",
+    "2"
+  ],
+  [
+    "focus-0264",
+    "Prevention & natural history / Natural history",
+    "A patient or investigator observes this: early, vague symptoms appear before the characteristic illness. Name the stage or interval.",
+    "Prodromal period",
+    "3"
+  ],
+  [
+    "focus-0265",
+    "Prevention & natural history / Natural history",
+    "Which stage or interval of disease is described? Characteristic signs and symptoms make the disease recognizable.",
+    "Clinical stage",
+    "2"
+  ],
+  [
+    "focus-0266",
+    "Prevention & natural history / Natural history",
+    "A patient or investigator observes this: characteristic signs and symptoms make the disease recognizable. Name the stage or interval.",
+    "Clinical stage",
+    "3"
+  ],
+  [
+    "focus-0267",
+    "Prevention & natural history / Natural history",
+    "Which stage or interval of disease is described? The illness reaches its peak severity.",
+    "Fastigium",
+    "2"
+  ],
+  [
+    "focus-0268",
+    "Prevention & natural history / Natural history",
+    "A patient or investigator observes this: the illness reaches its peak severity. Name the stage or interval.",
+    "Fastigium",
+    "3"
+  ],
+  [
+    "focus-0269",
+    "Prevention & natural history / Natural history",
+    "Which stage or interval of disease is described? Signs and symptoms begin to lessen after the peak.",
+    "Decline stage",
+    "2"
+  ],
+  [
+    "focus-0270",
+    "Prevention & natural history / Natural history",
+    "A patient or investigator observes this: signs and symptoms begin to lessen after the peak. Name the stage or interval.",
+    "Decline stage",
+    "3"
+  ],
+  [
+    "focus-0271",
+    "Prevention & natural history / Natural history",
+    "Which stage or interval of disease is described? The patient gradually recovers after the acute illness.",
+    "Convalescence",
+    "2"
+  ],
+  [
+    "focus-0272",
+    "Prevention & natural history / Natural history",
+    "A patient or investigator observes this: the patient gradually recovers after the acute illness. Name the stage or interval.",
+    "Convalescence",
+    "3"
+  ],
+  [
+    "focus-0273",
+    "Prevention & natural history / Natural history",
+    "Which stage or interval of disease is described? A lasting condition remains after the original disease resolves.",
+    "Sequela",
+    "2"
+  ],
+  [
+    "focus-0274",
+    "Prevention & natural history / Natural history",
+    "A patient or investigator observes this: a lasting condition remains after the original disease resolves. Name the stage or interval.",
+    "Sequela",
+    "3"
+  ],
+  [
+    "focus-0275",
+    "Prevention & natural history / Natural history",
+    "Which stage or interval of disease is described? An infected person is able to transmit the agent to others.",
+    "Period of communicability",
+    "2"
+  ],
+  [
+    "focus-0276",
+    "Prevention & natural history / Natural history",
+    "A patient or investigator observes this: an infected person is able to transmit the agent to others. Name the stage or interval.",
+    "Period of communicability",
+    "3"
+  ],
+  [
+    "focus-0277",
+    "Prevention & natural history / Natural history",
+    "Which stage or interval of disease is described? Time between symptom onset in a primary case and its secondary case.",
+    "Serial interval",
+    "2"
+  ],
+  [
+    "focus-0278",
+    "Prevention & natural history / Natural history",
+    "A patient or investigator observes this: time between symptom onset in a primary case and its secondary case. Name the stage or interval.",
+    "Serial interval",
+    "3"
+  ],
+  [
+    "focus-0279",
+    "Outbreak investigation / Case definitions & steps",
+    "Which outbreak investigation step is described? Investigators arrange supplies, permissions, staffing, and safety before visiting an outbreak site.",
+    "Prepare for field work",
+    "2"
+  ],
+  [
+    "focus-0280",
+    "Outbreak investigation / Case definitions & steps",
+    "During an investigation, the team does this: investigators arrange supplies, permissions, staffing, and safety before visiting an outbreak site. Name the step.",
+    "Prepare for field work",
+    "3"
+  ],
+  [
+    "focus-0281",
+    "Outbreak investigation / Case definitions & steps",
+    "Which outbreak investigation step is described? Reported cases are compared with the expected baseline to decide whether more illness than usual is occurring.",
+    "Establish outbreak existence",
+    "2"
+  ],
+  [
+    "focus-0282",
+    "Outbreak investigation / Case definitions & steps",
+    "During an investigation, the team does this: reported cases are compared with the expected baseline to decide whether more illness than usual is occurring. Name the step.",
+    "Establish outbreak existence",
+    "3"
+  ],
+  [
+    "focus-0283",
+    "Outbreak investigation / Case definitions & steps",
+    "Which outbreak investigation step is described? Clinical and laboratory evidence is reviewed to confirm what disease is causing the illnesses.",
+    "Verify diagnosis",
+    "2"
+  ],
+  [
+    "focus-0284",
+    "Outbreak investigation / Case definitions & steps",
+    "During an investigation, the team does this: clinical and laboratory evidence is reviewed to confirm what disease is causing the illnesses. Name the step.",
+    "Verify diagnosis",
+    "3"
+  ],
+  [
+    "focus-0285",
+    "Outbreak investigation / Case definitions & steps",
+    "Which outbreak investigation step is described? A standard set of clinical, person, place, and time criteria is written to count cases consistently.",
+    "Construct case definition",
+    "2"
+  ],
+  [
+    "focus-0286",
+    "Outbreak investigation / Case definitions & steps",
+    "During an investigation, the team does this: a standard set of clinical, person, place, and time criteria is written to count cases consistently. Name the step.",
+    "Construct case definition",
+    "3"
+  ],
+  [
+    "focus-0287",
+    "Outbreak investigation / Case definitions & steps",
+    "Which outbreak investigation step is described? Clinics and community sources are searched and each case is entered in a line list.",
+    "Find cases systematically",
+    "2"
+  ],
+  [
+    "focus-0288",
+    "Outbreak investigation / Case definitions & steps",
+    "During an investigation, the team does this: clinics and community sources are searched and each case is entered in a line list. Name the step.",
+    "Find cases systematically",
+    "3"
+  ],
+  [
+    "focus-0289",
+    "Outbreak investigation / Case definitions & steps",
+    "Which outbreak investigation step is described? Cases are summarized by characteristics, locations, and onset dates.",
+    "Person-place-time analysis",
+    "2"
+  ],
+  [
+    "focus-0290",
+    "Outbreak investigation / Case definitions & steps",
+    "During an investigation, the team does this: cases are summarized by characteristics, locations, and onset dates. Name the step.",
+    "Person-place-time analysis",
+    "3"
+  ],
+  [
+    "focus-0291",
+    "Outbreak investigation / Case definitions & steps",
+    "Which outbreak investigation step is described? Interviews and descriptive patterns are used to propose likely sources and transmission routes.",
+    "Develop hypotheses",
+    "2"
+  ],
+  [
+    "focus-0292",
+    "Outbreak investigation / Case definitions & steps",
+    "During an investigation, the team does this: interviews and descriptive patterns are used to propose likely sources and transmission routes. Name the step.",
+    "Develop hypotheses",
+    "3"
+  ],
+  [
+    "focus-0293",
+    "Outbreak investigation / Case definitions & steps",
+    "Which outbreak investigation step is described? Exposure frequencies or analytic comparisons are used to assess the suspected source.",
+    "Evaluate hypotheses",
+    "2"
+  ],
+  [
+    "focus-0294",
+    "Outbreak investigation / Case definitions & steps",
+    "During an investigation, the team does this: exposure frequencies or analytic comparisons are used to assess the suspected source. Name the step.",
+    "Evaluate hypotheses",
+    "3"
+  ],
+  [
+    "focus-0295",
+    "Outbreak investigation / Case definitions & steps",
+    "Which outbreak investigation step is described? When initial evidence does not fit, investigators revise the explanation and test it again.",
+    "Refine hypotheses",
+    "2"
+  ],
+  [
+    "focus-0296",
+    "Outbreak investigation / Case definitions & steps",
+    "During an investigation, the team does this: when initial evidence does not fit, investigators revise the explanation and test it again. Name the step.",
+    "Refine hypotheses",
+    "3"
+  ],
+  [
+    "focus-0297",
+    "Outbreak investigation / Case definitions & steps",
+    "Which outbreak investigation step is described? Laboratory results are compared with epidemiologic and environmental findings.",
+    "Evidence reconciliation",
+    "2"
+  ],
+  [
+    "focus-0298",
+    "Outbreak investigation / Case definitions & steps",
+    "During an investigation, the team does this: laboratory results are compared with epidemiologic and environmental findings. Name the step.",
+    "Evidence reconciliation",
+    "3"
+  ],
+  [
+    "focus-0299",
+    "Outbreak investigation / Case definitions & steps",
+    "Which outbreak investigation step is described? Investigators remove a suspected hazard or otherwise prevent additional exposures.",
+    "Implement control measures",
+    "2"
+  ],
+  [
+    "focus-0300",
+    "Outbreak investigation / Case definitions & steps",
+    "During an investigation, the team does this: investigators remove a suspected hazard or otherwise prevent additional exposures. Name the step.",
+    "Implement control measures",
+    "3"
+  ],
+  [
+    "focus-0301",
+    "Outbreak investigation / Case definitions & steps",
+    "Which outbreak investigation step is described? New cases continue to be monitored to judge whether control measures are working.",
+    "Maintain surveillance",
+    "2"
+  ],
+  [
+    "focus-0302",
+    "Outbreak investigation / Case definitions & steps",
+    "During an investigation, the team does this: new cases continue to be monitored to judge whether control measures are working. Name the step.",
+    "Maintain surveillance",
+    "3"
+  ],
+  [
+    "focus-0303",
+    "Outbreak investigation / Case definitions & steps",
+    "Which outbreak investigation step is described? Investigators share conclusions and recommendations with affected communities and officials.",
+    "Communicate findings",
+    "2"
+  ],
+  [
+    "focus-0304",
+    "Outbreak investigation / Case definitions & steps",
+    "During an investigation, the team does this: investigators share conclusions and recommendations with affected communities and officials. Name the step.",
+    "Communicate findings",
+    "3"
+  ],
+  [
+    "focus-0305",
+    "Outbreak investigation / Case definitions & steps",
+    "Which case or control term is described? A person meets the clinical and exposure criteria but lacks confirmatory laboratory evidence.",
+    "Suspected case",
+    "2"
+  ],
+  [
+    "focus-0306",
+    "Outbreak investigation / Case definitions & steps",
+    "An outbreak report uses this term: a person meets the clinical and exposure criteria but lacks confirmatory laboratory evidence. Name it.",
+    "Suspected case",
+    "3"
+  ],
+  [
+    "focus-0307",
+    "Outbreak investigation / Case definitions & steps",
+    "Which case or control term is described? A person meets clinical criteria and has supporting evidence but lacks definitive confirmation.",
+    "Probable case",
+    "2"
+  ],
+  [
+    "focus-0308",
+    "Outbreak investigation / Case definitions & steps",
+    "An outbreak report uses this term: a person meets clinical criteria and has supporting evidence but lacks definitive confirmation. Name it.",
+    "Probable case",
+    "3"
+  ],
+  [
+    "focus-0309",
+    "Outbreak investigation / Case definitions & steps",
+    "Which case or control term is described? A person meets the case criteria and has definitive laboratory confirmation.",
+    "Confirmed case",
+    "2"
+  ],
+  [
+    "focus-0310",
+    "Outbreak investigation / Case definitions & steps",
+    "An outbreak report uses this term: a person meets the case criteria and has definitive laboratory confirmation. Name it.",
+    "Confirmed case",
+    "3"
+  ],
+  [
+    "focus-0311",
+    "Outbreak investigation / Case definitions & steps",
+    "Which case or control term is described? A case classification based on symptoms and signs without laboratory proof.",
+    "Clinically compatible",
+    "2"
+  ],
+  [
+    "focus-0312",
+    "Outbreak investigation / Case definitions & steps",
+    "An outbreak report uses this term: a case classification based on symptoms and signs without laboratory proof. Name it.",
+    "Clinically compatible",
+    "3"
+  ],
+  [
+    "focus-0313",
+    "Outbreak investigation / Case definitions & steps",
+    "Which case or control term is described? A case meets the exposure link to another confirmed case or common source.",
+    "Epidemiologically linked",
+    "2"
+  ],
+  [
+    "focus-0314",
+    "Outbreak investigation / Case definitions & steps",
+    "An outbreak report uses this term: a case meets the exposure link to another confirmed case or common source. Name it.",
+    "Epidemiologically linked",
+    "3"
+  ],
+  [
+    "focus-0315",
+    "Outbreak investigation / Case definitions & steps",
+    "Which case or control term is described? The first case that comes to the attention of public health authorities.",
+    "Index case",
+    "2"
+  ],
+  [
+    "focus-0316",
+    "Outbreak investigation / Case definitions & steps",
+    "An outbreak report uses this term: the first case that comes to the attention of public health authorities. Name it.",
+    "Index case",
+    "3"
+  ],
+  [
+    "focus-0317",
+    "Outbreak investigation / Case definitions & steps",
+    "Which case or control term is described? The first person who becomes ill in a particular chain of transmission.",
+    "Primary case",
+    "2"
+  ],
+  [
+    "focus-0318",
+    "Outbreak investigation / Case definitions & steps",
+    "An outbreak report uses this term: the first person who becomes ill in a particular chain of transmission. Name it.",
+    "Primary case",
+    "3"
+  ],
+  [
+    "focus-0319",
+    "Outbreak investigation / Case definitions & steps",
+    "Which case or control term is described? A person infected by transmission from a primary case.",
+    "Secondary case",
+    "2"
+  ],
+  [
+    "focus-0320",
+    "Outbreak investigation / Case definitions & steps",
+    "An outbreak report uses this term: a person infected by transmission from a primary case. Name it.",
+    "Secondary case",
+    "3"
+  ],
+  [
+    "focus-0321",
+    "Outbreak investigation / Case definitions & steps",
+    "Which case or control term is described? Finding and following people who were exposed to an infectious case.",
+    "Contact tracing",
+    "2"
+  ],
+  [
+    "focus-0322",
+    "Outbreak investigation / Case definitions & steps",
+    "An outbreak report uses this term: finding and following people who were exposed to an infectious case. Name it.",
+    "Contact tracing",
+    "3"
+  ],
+  [
+    "focus-0323",
+    "Outbreak investigation / Case definitions & steps",
+    "Which case or control term is described? Restricting movement of exposed people who are not yet ill.",
+    "Quarantine",
+    "2"
+  ],
+  [
+    "focus-0324",
+    "Outbreak investigation / Case definitions & steps",
+    "An outbreak report uses this term: restricting movement of exposed people who are not yet ill. Name it.",
+    "Quarantine",
+    "3"
+  ],
+  [
+    "focus-0325",
+    "Outbreak investigation / Case definitions & steps",
+    "Which case or control term is described? Separating people who are ill and infectious from others.",
+    "Isolation",
+    "2"
+  ],
+  [
+    "focus-0326",
+    "Outbreak investigation / Case definitions & steps",
+    "An outbreak report uses this term: separating people who are ill and infectious from others. Name it.",
+    "Isolation",
+    "3"
+  ],
+  [
+    "focus-0327",
+    "Outbreak investigation / Case definitions & steps",
+    "Which case or control term is described? A vaccine or medicine given after exposure to prevent disease.",
+    "Post-exposure prophylaxis",
+    "2"
+  ],
+  [
+    "focus-0328",
+    "Outbreak investigation / Case definitions & steps",
+    "An outbreak report uses this term: a vaccine or medicine given after exposure to prevent disease. Name it.",
+    "Post-exposure prophylaxis",
+    "3"
+  ]
+]

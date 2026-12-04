@@ -10,6 +10,7 @@ QUESTIONS = json.loads((TRAINER / "data/questions.json").read_text())
 BANK = json.loads((TRAINER / "data/bank.js").read_text().removeprefix("window.BANK = ").rstrip(";\n"))
 CURATED_QUESTIONS = json.loads((ROOT / "data/curated-dd-questions.json").read_text())
 CURATED_QUESTIONS += json.loads((ROOT / "data/expanded-dd-questions.json").read_text())
+CURATED_QUESTIONS += json.loads((ROOT / "data/focused-dd-questions.json").read_text())
 TOPICS = BANK["topics"]
 
 # Rewrite multiple-choice stems that depend on choices which ProtoBowl does
