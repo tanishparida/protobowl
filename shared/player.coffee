@@ -576,7 +576,9 @@ class QuizPlayer
 				@notify "room manager login is only available in live rooms"
 			else
 				@_check_room_admin_key args[0]?.trim(), (result) =>
-					if result?.jurisdiction and @room?.name?.toLowerCase() in result.jurisdiction
+					if result?.error is 'not_configured'
+						@notify "room manager key is not configured on this server"
+					else if result?.jurisdiction and @room?.name?.toLowerCase() in result.jurisdiction
 						@_apotheify(result.name)
 					else
 						@notify "room manager key was not accepted"

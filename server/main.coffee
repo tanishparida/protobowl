@@ -369,7 +369,9 @@ class SocketQuizPlayer extends QuizPlayer
 	_check_moderator_pw: (pw, cb) -> remote?.check_moderator_pw(this, pw, cb)
 
 	_check_room_admin_key: (key, cb) ->
-		if room_admin_key_matches(key)
+		unless process.env.DD_ROOM_ADMIN_KEY
+			cb {error: 'not_configured'}
+		else if room_admin_key_matches(key)
 			cb {name: 'DD Room Admin', jurisdiction: [@room.name.toLowerCase()]}
 		else
 			cb null
