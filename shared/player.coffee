@@ -571,7 +571,16 @@ class QuizPlayer
 
 
 	command: (name, args) ->
-		if name is 'auth'
+		if name is 'admin'
+			unless @_check_room_admin_key
+				@notify "room manager login is only available in live rooms"
+			else
+				@_check_room_admin_key args[0]?.trim(), (result) =>
+					if result?.jurisdiction and @room?.name?.toLowerCase() in result.jurisdiction
+						@_apotheify(result.name)
+					else
+						@notify "room manager key was not accepted"
+		else if name is 'auth'
 			if !@_check_moderator_pw
 				@notify "privilege escalation not implemented"
 			else

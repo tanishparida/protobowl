@@ -17,6 +17,14 @@ util = require 'util'
 crypto = require 'crypto'
 namer = require '../shared/names'
 
+room_admin_key_matches = (provided) ->
+	expected = process.env.DD_ROOM_ADMIN_KEY
+	return false unless expected and typeof provided is 'string'
+	provided_buffer = Buffer.from provided
+	expected_buffer = Buffer.from expected
+	return false unless provided_buffer.length is expected_buffer.length
+	crypto.timingSafeEqual provided_buffer, expected_buffer
+
 rooms = {}
 {QuizRoom} = require '../shared/room'
 {QuizPlayer} = require '../shared/player'
@@ -359,6 +367,12 @@ class SocketQuizPlayer extends QuizPlayer
 		return ips
 
 	_check_moderator_pw: (pw, cb) -> remote?.check_moderator_pw(this, pw, cb)
+
+	_check_room_admin_key: (key, cb) ->
+		if room_admin_key_matches(key)
+			cb {name: 'DD Room Admin', jurisdiction: [@room.name.toLowerCase()]}
+		else
+			cb null
 
 	transfer_account: (cookie) ->
 		email = remote.parse_cookie(cookie)?.email

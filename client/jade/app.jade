@@ -356,6 +356,10 @@ html(lang="en")
 												i.icon-eye-close
 											button.btn.input.lose-command Relinquish Command
 
+									if !offline
+									div.expando.room-admin-login(style="display:none")
+										button.btn.input.room-admin-key-button(type="button", title="Use the private DD room manager key") Become room manager
+
 									div.expando.set-name
 										div.input-prepend
 											span.generate-name.add-on(style="width:21px", title="Public name", rel='tooltip')

@@ -183,9 +183,11 @@ renderUpdate = ->
 
 		if me.authorized('moderator') and !me.authorized('admin')
 			$('.relinquish-command').slideDown()
+			$('.room-admin-login').slideUp()
 			$('.set-name').slideUp()
 		else
 			$('.relinquish-command').slideUp()
+			$('.room-admin-login').slideDown()
 			$('.set-name').slideDown()
 
 		count = (1 for u of room.users).length

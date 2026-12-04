@@ -494,6 +494,12 @@ $('.speed').change ->
 $('.categories').change ->
 	me.set_category $('.categories').val()
 
+$('.room-admin-key-button').click (e) ->
+	e.preventDefault()
+	key = window.prompt "Enter the DD room manager key."
+	return unless key?.trim()
+	chat "@$> admin #{key.trim()}", true
+
 $('.difficulties').change -> me.set_difficulty $('.difficulties').val()
 
 # Why should I clutter my mind with general information 

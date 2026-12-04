@@ -22,6 +22,8 @@ Firebase Hosting serves the ProtoBowl client and DD question bank; the original 
 
 Render's free service can sleep after 15 minutes without inbound traffic. It wakes on a new HTTP request or WebSocket connection, so the first visit after a long idle period may take a short while. A live game with WebSocket activity keeps the service awake. Firebase Hosting remains the public site URL.
 
+To enable the private room-manager login, set `DD_ROOM_ADMIN_KEY` as a secret environment variable on the Render service. In a live room, choose **Become room manager** in Settings and enter that key. The key is checked by the server and must not be committed to the repository.
+
 Build the client with `node web.js`, then publish the generated `build/release` directory to Firebase Hosting. The Socket.IO service must be deployed separately from `render.yaml`.
 
 ## Attribution
