@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Generate a large set of original DD practice questions from test concepts.
-
-The output is deterministic. Numeric items use checked formulas, while the
-scenario items turn core test concepts into short-answer applications.
-"""
+"""Generate original, non-mathematical DD practice questions from test concepts."""
 import json
 from pathlib import Path
 
@@ -89,137 +85,6 @@ DOSE_PAIRS = [
     ("air pollution", "cardiovascular disease"), ("pesticide exposure", "neurologic harm"),
 ]
 PERIODS = ["three months", "six months", "one year", "two years", "18 months"]
-
-
-def custom_numeric_questions():
-    """Make 500 arithmetic questions across ten distinct epidemiology measures."""
-    questions = []
-    for i in range(50):
-        venue, food, disease, exposure = (
-            VENUES[i % 10], FOODS[(i * 3) % 10], DISEASES[(i * 7) % 10],
-            EXPOSURES[i % 10],
-        )
-        n = 100 + 20 * i
-        pct = [5, 10, 15, 20, 25][i % 5]
-        cases = n * pct // 100
-        period = PERIODS[i % len(PERIODS)]
-
-        questions.append((
-            "Epi basics & definitions / Rates & measures",
-            f"At {venue}, {cases} of {n} people who ate {food} became ill. What was the attack rate?",
-            f"{pct}%", "3",
-        ))
-
-        at_risk = 200 + 20 * i
-        new_cases = at_risk * pct // 100
-        questions.append((
-            "Epi basics & definitions / Rates & measures",
-            f"A health department follows {at_risk} disease-free residents for {period}; {new_cases} develop {disease}. What is the cumulative incidence?",
-            f"{pct}%", "3",
-        ))
-
-        population = 500 + 20 * i
-        existing = population * pct // 100
-        questions.append((
-            "Epi basics & definitions / Rates & measures",
-            f"On a survey date, {existing} of {population} residents at {venue} have {disease}. What is the point prevalence?",
-            f"{pct}%", "3",
-        ))
-
-        person_years = (i + 1) * 1000
-        incident = 2 + (i % 9)
-        incident_cases = incident * (i + 1)
-        questions.append((
-            "Epi basics & definitions / Rates & measures",
-            f"A cohort contributes {person_years:,} person-years and has {incident_cases} new cases of {disease}. What is the incidence rate per 1,000 person-years?",
-            f"{incident} per 1000 person-years", "3",
-        ))
-
-        cases_total = 100 + 20 * i
-        fatality_pct = [5, 10, 15, 20, 25][i % 5]
-        deaths = cases_total * fatality_pct // 100
-        questions.append((
-            "Epi basics & definitions / Rates & measures",
-            f"In a hypothetical outbreak of {disease} at {venue}, {deaths} of {cases_total} diagnosed patients die. What is the case-fatality proportion?",
-            f"{fatality_pct}%", "3",
-        ))
-
-        population = (i + 1) * 100_000
-        mortality = 5 * (1 + i % 10)
-        deaths = mortality * (i + 1)
-        questions.append((
-            "Epi basics & definitions / Rates & measures",
-            f"A population of {population:,} has {deaths} deaths from {disease} in one year. What is the annual disease-specific mortality rate per 100,000?",
-            str(mortality), "3",
-        ))
-
-        risk_unexposed = [5, 10, 15, 20, 25][i % 5]
-        risk_ratio = 2 + i % 3
-        risk_exposed = risk_unexposed * risk_ratio
-        n_exposed = 100 + 20 * i
-        n_unexposed = 120 + 20 * i
-        exposed_cases = n_exposed * risk_exposed // 100
-        unexposed_cases = n_unexposed * risk_unexposed // 100
-        questions.append((
-            "Statistics concepts / Probability & distributions",
-            f"At {venue}, {exposed_cases} of {n_exposed} people exposed to {exposure} develop {EXPOSURE_DISEASES[i % 10]}, compared with {unexposed_cases} of {n_unexposed} unexposed people. What is the risk ratio?",
-            str(risk_ratio), "3",
-        ))
-
-        # Case-control 2x2 table with a known integer cross-product ratio.
-        odds_ratio = 2 + i % 8
-        control_exposed = 10
-        case_unexposed = 20
-        control_unexposed = 40
-        case_exposed = odds_ratio * 5
-        scale = i + 1
-        case_exposed *= scale
-        case_unexposed *= scale
-        control_exposed *= scale
-        control_unexposed *= scale
-        questions.append((
-            "Statistics concepts / Probability & distributions",
-            f"In a case-control study of {EXPOSURE_DISEASES[i % 10]} at {venue}, exposed cases={case_exposed}, unexposed cases={case_unexposed}, exposed controls={control_exposed}, and unexposed controls={control_unexposed}. What is the odds ratio, rounded to the nearest whole number?",
-            str(round(case_exposed * control_unexposed / (case_unexposed * control_exposed))), "3",
-        ))
-
-        unvaccinated_risk = [20, 30, 40, 50, 60][i % 5]
-        effectiveness = [50, 60, 70, 80][(i // 5) % 4]
-        vaccinated_risk = unvaccinated_risk * (100 - effectiveness) // 100
-        trial_size = 1000 + 1000 * i
-        unvaccinated_cases = trial_size * unvaccinated_risk // 100
-        vaccinated_cases = trial_size * vaccinated_risk // 100
-        questions.append((
-            "Immunity & vaccines / Vaccines & trials",
-            f"In a vaccine study for {VACCINE_DISEASES[i % 10]}, {unvaccinated_cases} of {trial_size} unvaccinated people and {vaccinated_cases} of {trial_size} vaccinated people become ill. What is the estimated vaccine effectiveness?",
-            f"{effectiveness}%", "3",
-        ))
-
-        # Give the diagnostic-test set balanced examples of all four measures.
-        metric = i % 4
-        rate = [70, 75, 80, 85, 90][(i // 4) % 5]
-        total = 100 + 20 * i
-        if metric == 0:
-            true_positive = total * rate // 100
-            question = f"Among {total} people known to have {disease}, a test correctly identifies {true_positive} as positive. What is its sensitivity?"
-            answer = f"{rate}%"
-        elif metric == 1:
-            true_negative = total * rate // 100
-            question = f"Among {total} people known not to have {disease}, a test correctly returns {true_negative} negative results. What is its specificity?"
-            answer = f"{rate}%"
-        elif metric == 2:
-            true_positive = total * rate // 100
-            false_positive = total - true_positive
-            question = f"A test gives {true_positive} true positives and {false_positive} false positives. What is the positive predictive value?"
-            answer = f"{rate}%"
-        else:
-            true_negative = total * rate // 100
-            false_negative = total - true_negative
-            question = f"A test gives {true_negative} true negatives and {false_negative} false negatives. What is the negative predictive value?"
-            answer = f"{rate}%"
-        questions.append(("Lab methods / Diagnostic tests", question, answer, "3"))
-
-    return questions
 
 
 # Each row supplies two clear, self-contained phrasings of a test concept.
@@ -443,11 +308,11 @@ def custom_concept_questions():
 
 
 def main():
-    generated = custom_numeric_questions() + custom_concept_questions()
-    if len(custom_numeric_questions()) != 500 or len(custom_concept_questions()) != 500:
-        raise SystemExit("Expansion source must produce exactly 1,000 questions")
+    generated = custom_concept_questions()
+    if len(generated) != 500:
+        raise SystemExit("Expansion source must produce exactly 500 non-math questions")
     rows = []
-    for index, (category, question, answer, difficulty) in enumerate(generated, start=1):
+    for index, (category, question, answer, difficulty) in enumerate(generated, start=501):
         rows.append([f"expand-{index:04d}", category, question, answer, difficulty])
     output = ROOT / "data/expanded-dd-questions.json"
     output.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n")

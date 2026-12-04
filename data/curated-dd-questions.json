@@ -1,147 +1,794 @@
 [
-  ["custom-001", "Epi basics & definitions / Rates & measures", "At a school picnic, 18 of 90 people who ate the potato salad became ill. What was the attack rate?", "20%"],
-  ["custom-002", "Epi basics & definitions / Rates & measures", "A town records 24 new cases among 12,000 disease-free residents during one year. What is the one-year cumulative incidence?", "0.2%"],
-  ["custom-003", "Epi basics & definitions / Rates & measures", "A clinic follows 2,000 people for one year and observes 10 new cases. What is the incidence rate per 1,000 person-years?", "5/1000 PY"],
-  ["custom-004", "Epi basics & definitions / Rates & measures", "A school has 30 existing asthma cases among 600 students on September 1. What measure is 5%?", "Point prevalence"],
-  ["custom-005", "Epi basics & definitions / Rates & measures", "In an outbreak, 8 of 160 ill people die. What is the case-fatality proportion?", "5%"],
-  ["custom-006", "Epi basics & definitions / Rates & measures", "A region records 40 deaths from a disease among 200,000 residents this year. What is the crude disease-specific mortality rate per 100,000?", "20 per 100,000"],
-  ["custom-007", "Epi basics & definitions / Rates & measures", "After an imported measles case, 6 of 30 susceptible household contacts become ill. What is this proportion called?", "Secondary attack rate"],
-  ["custom-008", "Epi basics & definitions / Rates & measures", "A cohort has 12 cases among 300 exposed people and 3 among 300 unexposed people. What is the risk difference?", "3 percentage points"],
-  ["custom-009", "Epi basics & definitions / Rates & measures", "An incidence rate uses the total time each participant remains at risk. What denominator does it use?", "Person-time"],
-  ["custom-010", "Epi basics & definitions / Rates & measures", "A disease has 50 new cases this year and 500 people currently living with it. Which count is incidence?", "50 new cases"],
-  ["custom-011", "Study design / Observational designs", "Researchers select people with and without leukemia, then compare their earlier pesticide exposure. What design is this?", "Case-control study"],
-  ["custom-012", "Study design / Observational designs", "Researchers enroll people by whether they drink well water, then compare later rates of stomach illness. What design is this?", "Cohort study"],
-  ["custom-013", "Study design / Observational designs", "Researchers measure current exercise and blood pressure once in a sample of adults. What design is this?", "Cross-sectional study"],
-  ["custom-014", "Study design / Observational designs", "A researcher compares county-level smoking rates with county-level cancer rates, without individual records. What design is this?", "Ecological study"],
-  ["custom-015", "Study design / Trials & interventions", "A trial assigns participants by coin flip to a new vaccine or placebo. What feature makes this randomized?", "Random allocation"],
-  ["custom-016", "Study design / Trials & interventions", "Neither participants nor outcome assessors know who received the active treatment. What trial feature is used?", "Double blinding"],
-  ["custom-017", "Study design / Trials & interventions", "A hospital introduces a handwashing program on one ward and compares infections before and after, with no control ward. What design is this?", "Before-after study"],
-  ["custom-018", "Study design / Observational designs", "A case-control study chooses each control from people who could have become a case at the same time. What sampling approach is this?", "Incidence density sampling"],
-  ["custom-019", "Study design / Observational designs", "A study compares people who received a medication with similar people who did not, using existing medical records and no assigned treatment. What broad design category is this?", "Observational study"],
-  ["custom-020", "Study design / Observational designs", "A researcher follows a group of workers who all handled asbestos and records several different health outcomes. Which design is suited to this?", "Cohort study"],
-  ["custom-021", "Statistics concepts / Confidence intervals & estimates", "A 95% confidence interval for a risk ratio is 0.8 to 1.3. What is the null value that the interval crosses?", "1"],
-  ["custom-022", "Statistics concepts / Confidence intervals & estimates", "An odds ratio has a 95% confidence interval of 1.4 to 2.1. What conclusion is supported at the 0.05 level?", "Statistically significant association"],
-  ["custom-023", "Statistics concepts / Confidence intervals & estimates", "Two studies estimate the same effect, but one has a much narrower confidence interval. Which study has greater precision?", "The narrower interval"],
-  ["custom-024", "Statistics concepts / Hypothesis tests & p-values", "A result has p = 0.03 with a prespecified alpha of 0.05. What decision should investigators make about the null hypothesis?", "Reject the null hypothesis"],
-  ["custom-025", "Statistics concepts / Hypothesis tests & p-values", "A study reports p = 0.20. Under the null hypothesis, what is the probability of a result this extreme or more extreme?", "20%"],
-  ["custom-026", "Statistics concepts / Hypothesis tests & p-values", "A researcher tests 40 outcomes and reports only the one with p < 0.05. What problem can this create?", "Multiple comparisons"],
-  ["custom-027", "Statistics concepts / Probability & distributions", "In a strongly right-skewed income distribution, is the mean usually above or below the median?", "Above"],
-  ["custom-028", "Statistics concepts / Probability & distributions", "For a symmetric bell-shaped distribution, about what percentage of observations fall within two standard deviations of the mean?", "95%"],
-  ["custom-029", "Statistics concepts / Probability & distributions", "A sample's standard deviation is large. Are its values generally more spread out or more clustered around the mean?", "More spread out"],
-  ["custom-030", "Statistics concepts / Probability & distributions", "An estimate is standardized so age differences between two populations do not distort their comparison. What type of rate is reported?", "Age-adjusted rate"],
-  ["custom-031", "Lab methods / Diagnostic tests", "A rapid test is used to screen a large group. Which property helps ensure few infected people are missed?", "High sensitivity"],
-  ["custom-032", "Lab methods / Diagnostic tests", "A confirmatory test aims to minimize false positives. Which property should be high?", "Specificity"],
-  ["custom-033", "Lab methods / Diagnostic tests", "A patient tests positive, and the clinician asks how likely the patient truly has the disease. Which measure answers this?", "Positive predictive value"],
-  ["custom-034", "Lab methods / Diagnostic tests", "A patient tests negative, and the clinician asks how likely the patient is truly disease-free. Which measure answers this?", "Negative predictive value"],
-  ["custom-035", "Lab methods / Diagnostic tests", "A test's sensitivity stays fixed, but disease prevalence rises. What happens to its positive predictive value?", "It increases"],
-  ["custom-036", "Lab methods / Diagnostic tests", "A test detects antibodies made by the patient's immune system rather than pathogen genetic material. What kind of test is this?", "Serologic test"],
-  ["custom-037", "Lab methods / Laboratory methods & genetics", "A laboratory amplifies a pathogen's DNA through repeated temperature cycles. Which method is being used?", "PCR"],
-  ["custom-038", "Lab methods / Laboratory methods & genetics", "A culture grows bacteria from a patient's specimen so they can be identified and tested against drugs. What is the drug test called?", "Antimicrobial susceptibility testing"],
-  ["custom-039", "Lab methods / Laboratory methods & genetics", "A sequencing lab compares pathogen genomes to identify mutations shared by outbreak cases. What is it comparing?", "Genetic sequences"],
-  ["custom-040", "Lab methods / Laboratory methods & genetics", "A laboratory uses antibodies tagged with a fluorescent dye to locate a pathogen in tissue. What method is this?", "Immunofluorescence"],
-  ["custom-041", "Surveillance / Surveillance methods", "Hospitals in a chosen network send weekly reports, even when they see no cases. What reporting feature is this?", "Zero reporting"],
-  ["custom-042", "Surveillance / Surveillance methods", "A health department routinely receives case reports from clinicians without actively searching records. What surveillance type is this?", "Passive surveillance"],
-  ["custom-043", "Surveillance / Surveillance methods", "An epidemiologist calls every hospital daily to find unreported cases. What surveillance type is this?", "Active surveillance"],
-  ["custom-044", "Surveillance / Reporting & monitoring", "A system tracks a small set of hospitals selected to represent wider disease trends. What surveillance design is this?", "Sentinel surveillance"],
-  ["custom-045", "Surveillance / Surveillance methods", "A health department combines lab reports, school absence, and emergency visits to detect an unusual rise. What activity is this?", "Syndromic surveillance"],
-  ["custom-046", "Outbreak investigation / Case definitions & steps", "An outbreak team first confirms that reported cases truly meet the illness criteria. Which investigation step is this?", "Verify diagnosis"],
-  ["custom-047", "Outbreak investigation / Case definitions & steps", "Investigators interview early patients about meals and activities to develop possible explanations. What are they generating?", "Hypotheses"],
-  ["custom-048", "Outbreak investigation / Exposure & source finding", "In a cohort outbreak study, 24 of 80 people who ate a dish became ill. What is the food-specific attack rate?", "30%"],
-  ["custom-049", "Outbreak investigation / Exposure & source finding", "In a cohort study, illness risk is 40% among people who ate a dish and 10% among those who did not. What is the risk ratio?", "4"],
-  ["custom-050", "Outbreak investigation / Exposure & source finding", "An outbreak team finds that illness began after a single catered meal and cases occurred within one incubation period. What source pattern is likely?", "Point source"],
-  ["custom-051", "Graphs & data display / Graphs & epidemic curves", "An epidemic curve has several sharp peaks, each about one incubation period after the previous peak. What spread pattern does this suggest?", "Propagated spread"],
-  ["custom-052", "Graphs & data display / Graphs & epidemic curves", "An epidemic curve has a long plateau after a contaminated water system remains in use. What source pattern fits?", "Continuous common source"],
-  ["custom-053", "Graphs & data display / Graphs & epidemic curves", "An epidemic curve plots the number of new cases against what variable?", "Time"],
-  ["custom-054", "Graphs & data display / Maps & spatial data", "A map marks each patient's home with a point to look for geographic clustering. What map type is this?", "Spot map"],
-  ["custom-055", "Graphs & data display / Maps & spatial data", "A map scales each region's area according to its population rather than its land size. What map is this?", "Cartogram"],
-  ["custom-056", "Transmission & chain of infection / Chain of infection", "A person inhales influenza virus through the nose. Which chain-of-infection link is the nose?", "Portal of entry"],
-  ["custom-057", "Transmission & chain of infection / Chain of infection", "Respiratory secretions leave an infected person through the mouth and nose. Which chain-of-infection link is this?", "Portal of exit"],
-  ["custom-058", "Transmission & chain of infection / Chain of infection", "A contaminated food item carries Salmonella between the reservoir and a diner. What transmission vehicle is involved?", "Food"],
-  ["custom-059", "Transmission & chain of infection / Transmission routes", "A tick transfers a pathogen from an animal reservoir to a person. What transmission route is this?", "Vector-borne transmission"],
-  ["custom-060", "Transmission & chain of infection / Transmission routes", "An infected pregnant person transmits a pathogen to the fetus before birth. What route is this?", "Vertical transmission"],
-  ["custom-061", "Transmission & chain of infection / Transmission routes", "A pathogen spreads when contaminated hands move it from a bathroom surface to ready-to-eat food. What route is this?", "Fecal-oral transmission"],
-  ["custom-062", "Prevention & natural history / Natural history", "A person is infected but has no symptoms yet and will develop symptoms later. Which disease period are they in?", "Incubation period"],
-  ["custom-063", "Prevention & natural history / Natural history", "A person has vague early symptoms before the distinctive features of an illness appear. What period is this?", "Prodromal period"],
-  ["custom-064", "Prevention & natural history / Prevention levels", "A clinic finds precancerous lesions during screening before symptoms begin. Which prevention level is this?", "Secondary"],
-  ["custom-065", "Prevention & natural history / Prevention levels", "A smoking-cessation program treats people who already have lung disease to reduce disability. Which prevention level is this?", "Tertiary"],
-  ["custom-066", "Prevention & natural history / Prevention levels", "City planning adds safe walking paths before inactivity becomes common. Which prevention level is this?", "Primordial"],
-  ["custom-067", "Immunity & vaccines / Immune response", "A person recovers from measles and later resists reinfection because their immune system remembers the virus. What is this called?", "Immunologic memory"],
-  ["custom-068", "Immunity & vaccines / Immune response", "A baby receives ready-made antibodies through a placental transfer. What immunity type is this?", "Natural passive immunity"],
-  ["custom-069", "Immunity & vaccines / Vaccines & trials", "A vaccine uses a harmless piece of a pathogen rather than the whole organism. What broad vaccine type is this?", "Subunit vaccine"],
-  ["custom-070", "Immunity & vaccines / Vaccines & trials", "A vaccine contains a weakened form of a pathogen that can replicate but usually causes little disease. What type is it?", "Live attenuated vaccine"],
-  ["custom-071", "Immunity & vaccines / Vaccines & trials", "A community has enough immune people that chains of transmission are less likely to continue. What effect is this?", "Herd immunity"],
-  ["custom-072", "Causation (Hill, Koch, Evans) / Bradford Hill criteria", "A suspected exposure occurs before disease onset. Which causal criterion must this satisfy?", "Temporality"],
-  ["custom-073", "Causation (Hill, Koch, Evans) / Bradford Hill criteria", "A relationship appears in many populations, study designs, and settings. Which Bradford Hill criterion does this support?", "Consistency"],
-  ["custom-074", "Causation (Hill, Koch, Evans) / Bradford Hill criteria", "As exposure dose rises, disease risk rises in parallel. Which causal criterion is illustrated?", "Biological gradient"],
-  ["custom-075", "Causation (Hill, Koch, Evans) / Causal reasoning", "A factor that must be present in every sufficient causal combination is called what?", "Necessary cause"],
-  ["custom-076", "Causation (Hill, Koch, Evans) / Causal reasoning", "Several component causes combine to form one complete causal mechanism in Rothman's model. What is the complete combination called?", "Sufficient cause"],
-  ["custom-077", "Bias & confounding / Confounding & effect modification", "Age is linked to both vaccination and severe disease, distorting the observed vaccine effect. What is age in this analysis?", "Confounder"],
-  ["custom-078", "Bias & confounding / Selection & information bias", "Cases recall a past meal more carefully than controls because they are trying to explain their illness. What bias may result?", "Recall bias"],
-  ["custom-079", "Bias & confounding / Selection & information bias", "A laboratory test classifies cases as exposed more often than it classifies controls with the same true exposure. What bias is this?", "Differential misclassification"],
-  ["custom-080", "Bias & confounding / Selection & information bias", "People with mild symptoms are less likely to answer an outbreak survey than people with severe symptoms. What kind of bias may this cause?", "Nonresponse bias"],
-  ["custom-081", "Pathogens & diseases / Pathogens & transmission", "A patient develops a descending paralysis after eating improperly canned vegetables. Which bacterial toxin is the likely cause?", "Botulinum toxin"],
-  ["custom-082", "Pathogens & diseases / Pathogens & transmission", "A child has a barking cough and a membrane in the throat after missing routine vaccines. Which bacterium is a concern?", "Corynebacterium diphtheriae"],
-  ["custom-083", "Pathogens & diseases / Disease characteristics", "An illness begins suddenly and lasts only a short time. What time-course term describes it?", "Acute"],
-  ["custom-084", "Pathogens & diseases / Disease characteristics", "A disease persists for years and may slowly worsen. What time-course term describes it?", "Chronic"],
-  ["custom-085", "Pathogens & diseases / Pathogens & transmission", "A prion disease affects the brain after a long incubation and is linked to contaminated beef. What disease is this?", "Variant Creutzfeldt-Jakob disease"],
-  ["custom-086", "Foodborne & waterborne / Foodborne & waterborne outbreaks", "Several people develop bloody diarrhea and kidney injury after eating undercooked hamburger. Which pathogen is a leading concern?", "E. coli O157:H7"],
-  ["custom-087", "Foodborne & waterborne / Foodborne & waterborne outbreaks", "A person develops fever and diarrhea after eating contaminated eggs. Which bacterium is a common cause?", "Salmonella"],
-  ["custom-088", "Foodborne & waterborne / Foodborne & waterborne outbreaks", "A pregnant patient develops fever after eating unpasteurized soft cheese. Which foodborne pathogen is especially concerning?", "Listeria monocytogenes"],
-  ["custom-089", "Foodborne & waterborne / Food safety & prevention", "A cook uses the same cutting board for raw chicken and salad without washing it. What food-safety hazard occurred?", "Cross-contamination"],
-  ["custom-090", "Foodborne & waterborne / Food safety & prevention", "A food handler keeps cooked rice warm at room temperature for several hours. What condition enables bacterial growth?", "Time-temperature abuse"],
-  ["custom-091", "History & people / Pioneers", "A physician mapped cholera deaths around a London water pump in 1854. Who was he?", "John Snow"],
-  ["custom-092", "History & people / Pioneers", "A physician required handwashing with chlorinated lime after autopsies to reduce childbed fever. Who was he?", "Ignaz Semmelweis"],
-  ["custom-093", "History & people / Pioneers", "A nurse used mortality statistics to argue for sanitation improvements during the Crimean War. Who was she?", "Florence Nightingale"],
-  ["custom-094", "History & people / Discoveries & milestones", "A controlled trial among sailors showed citrus fruit prevented scurvy. Which physician conducted it?", "James Lind"],
-  ["custom-095", "Organizations & policy / Public health organizations", "Which U.S. agency coordinates national public health surveillance and outbreak response?", "CDC"],
-  ["custom-096", "Organizations & policy / Public health organizations", "Which international agency coordinates global public health guidance under the International Health Regulations?", "World Health Organization"],
-  ["custom-097", "Organizations & policy / Policy & reporting", "A clinician reports a legally reportable disease to the local health department. What reporting category is it?", "Notifiable disease"],
-  ["custom-098", "Organizations & policy / Public health organizations", "A federal network uses DNA patterns to link foodborne bacterial isolates across outbreaks. What network is this?", "PulseNet"],
-  ["custom-099", "Statistics concepts / Hypothesis tests & p-values", "A study estimates a risk ratio of exactly 1.0. What does this indicate about the observed risks?", "No difference"],
-  ["custom-101", "Study design / Observational designs", "Investigators compare illness in all guests who did and did not eat each dish at a wedding. Which measure can they calculate directly?", "Risk ratio"],
-  ["custom-102", "Study design / Observational designs", "Investigators sample cases and controls after a restaurant outbreak and compare prior food exposures. Which measure is commonly calculated?", "Odds ratio"],
-  ["custom-103", "Outbreak investigation / Exposure & source finding", "A single food has the highest attack rate among people who ate it and a low rate among those who did not. What should investigators suspect?", "That food"],
-  ["custom-104", "Outbreak investigation / Case definitions & steps", "An outbreak team lists each patient with age, symptom onset, and likely exposures. What tool are they creating?", "Line list"],
-  ["custom-105", "Outbreak investigation / Case definitions & steps", "Investigators compare illness rates between exposed and unexposed groups to test a food hypothesis. Which investigation step is this?", "Evaluate hypotheses"],
-  ["custom-106", "Transmission & chain of infection / Chain of infection", "A community has poor nutrition and low vaccine coverage, making residents easier to infect. Which chain link do they represent?", "Susceptible host"],
-  ["custom-107", "Transmission & chain of infection / Chain of infection", "A contaminated water tank maintains Legionella between outbreaks. What chain-of-infection component is the tank?", "Reservoir"],
-  ["custom-108", "Transmission & chain of infection / Chain of infection", "A mosquito acquires a virus from an infected bird and later passes it to a person. What is the mosquito?", "Vector"],
-  ["custom-109", "Prevention & natural history / Natural history", "A person has been infected but remains symptom-free and can transmit the pathogen. What type of carrier are they?", "Asymptomatic carrier"],
-  ["custom-110", "Prevention & natural history / Prevention levels", "A nurse teaches people with diabetes how to prevent foot ulcers and disability. Which prevention level is this?", "Tertiary"],
-  ["custom-111", "Immunity & vaccines / Vaccines & trials", "A vaccine prevents infection in 90 of 100 vaccinated people who would otherwise have been expected to become infected. What is the vaccine efficacy?", "90%"],
-  ["custom-112", "Immunity & vaccines / Vaccines & trials", "A vaccine performs well in a tightly controlled trial. Which measure describes performance under those ideal conditions?", "Efficacy"],
-  ["custom-113", "Immunity & vaccines / Vaccines & trials", "A vaccine performs well in routine clinics with typical patients and adherence. Which measure describes this?", "Effectiveness"],
-  ["custom-114", "Lab methods / Laboratory methods & genetics", "A lab runs a blank sample alongside patient samples to detect contamination introduced during processing. What control is the blank?", "Negative control"],
-  ["custom-115", "Lab methods / Laboratory methods & genetics", "A lab runs a sample known to contain the target organism to check whether the assay can detect it. What control is this?", "Positive control"],
-  ["custom-116", "Graphs & data display / Graphs & epidemic curves", "A line graph shows weekly counts of a disease across a year. What feature is most useful for spotting seasonality?", "Repeating peaks"],
-  ["custom-117", "Bias & confounding / Confounding & effect modification", "The effect of a vaccine is strong in older adults but weak in children, even after controlling confounding. What phenomenon may this be?", "Effect modification"],
-  ["custom-118", "Bias & confounding / Selection & information bias", "A survey question labels one treatment as dangerous, leading respondents to give different answers. What bias is introduced by the interviewer?", "Interviewer bias"],
-  ["custom-119", "Epi basics & definitions / Frequency & patterns", "A disease occurs at a steady low level in a population but occasionally rises above expectation. What is the steady baseline called?", "Endemic level"],
-  ["custom-120", "Epi basics & definitions / Frequency & patterns", "Cases occur irregularly with no predictable pattern and no sustained transmission. What pattern is this?", "Sporadic"],
-  ["custom-121", "Pathogens & diseases / Pathogens & transmission", "A patient develops an expanding erythema migrans rash after a tick bite in the northeastern United States. Which bacterial disease is likely?", "Lyme disease"],
-  ["custom-122", "Pathogens & diseases / Pathogens & transmission", "A patient develops fever, jaundice, and kidney injury after exposure to floodwater contaminated by animal urine. Which infection is likely?", "Leptospirosis"],
-  ["custom-123", "Foodborne & waterborne / Foodborne & waterborne outbreaks", "People develop vomiting and diarrhea after swimming in water contaminated with human sewage. What transmission route is most likely?", "Fecal-oral"],
-  ["custom-124", "Foodborne & waterborne / Foodborne & waterborne outbreaks", "A restaurant outbreak affects only people who drank ice from one machine; the water supply is contaminated. What is the likely vehicle?", "Contaminated ice"],
-  ["custom-125", "Causation (Hill, Koch, Evans) / Koch & Evans postulates", "A researcher shows that a pathogen is present in every diseased host but absent from healthy hosts. Which classic framework is being applied?", "Koch's postulates"],
-  ["custom-126", "Causation (Hill, Koch, Evans) / Bradford Hill criteria", "A suspected cause has a biologically plausible mechanism supported by laboratory evidence. Which causal criterion does this support?", "Plausibility"],
-  ["custom-127", "Study design / Trials & interventions", "Participants receive treatment A for a month, then switch to treatment B after a washout period. What trial design is this?", "Crossover trial"],
-  ["custom-128", "Study design / Observational designs", "Investigators match each case with a control of the same age and sex. What design feature is this?", "Matching"],
-  ["custom-129", "Statistics concepts / Hypothesis tests & p-values", "A researcher sees a statistically significant result but the actual effect is too small to matter to patients. What distinction is this?", "Clinical significance"],
-  ["custom-130", "Statistics concepts / Confidence intervals & estimates", "A study is repeated with a much larger sample, and its confidence interval becomes narrower. What improved?", "Precision"],
-  ["custom-131", "Famous outbreaks", "The 1993 Jack in the Box outbreak was linked to undercooked hamburgers. Which pathogen caused the severe illnesses?", "E. coli O157:H7"],
-  ["custom-132", "Famous outbreaks", "A multistate outbreak linked to cantaloupes in 2011 caused severe illness among pregnant people and older adults. Which pathogen was responsible?", "Listeria monocytogenes"],
-  ["custom-133", "Famous outbreaks", "The 1976 Philadelphia outbreak that gave Legionnaires’ disease its name occurred during what gathering?", "American Legion convention"],
-  ["custom-134", "Chronic, environmental & injury / Chronic & environmental disease", "A miner develops progressive lung scarring after years of inhaling crystalline silica dust. What disease is this?", "Silicosis"],
-  ["custom-135", "Chronic, environmental & injury / Chronic & environmental disease", "Which summary measure combines years lost to early death with years lived with disability?", "DALY"],
-  ["custom-136", "Chronic, environmental & injury / Chronic & environmental disease", "In burden-of-disease calculations, what quantity counts the years lost when someone dies earlier than expected?", "Years of life lost"],
-  ["custom-137", "Chronic, environmental & injury / Chronic & environmental disease", "A child with pica lives in a home with peeling paint and develops a high blood lead level. Which toxic metal is the concern?", "Lead"],
-  ["custom-138", "Foodborne & waterborne / Foodborne & waterborne outbreaks", "Several people develop rapid vomiting after eating rice that was cooked earlier and held warm for hours. Which bacterium is a likely cause?", "Bacillus cereus"],
-  ["custom-139", "Foodborne & waterborne / Foodborne & waterborne outbreaks", "A person develops fever and muscle pain after eating undercooked pork containing parasite larvae. Which parasite is a likely cause?", "Trichinella"],
-  ["custom-140", "Foodborne & waterborne / Foodborne & waterborne outbreaks", "People become ill after eating a toxin that bacteria produced in food before it was served. What type of foodborne illness is this?", "Food intoxication"],
-  ["custom-141", "Foodborne & waterborne / Foodborne & waterborne outbreaks", "People eat live bacteria in contaminated food, and the bacteria then multiply in the intestine. What type of illness is this?", "Foodborne infection"],
-  ["custom-142", "Organizations & policy / Public health organizations", "Which U.S. agency enforces workplace safety rules and investigates hazards that can injure or sicken workers?", "OSHA"],
-  ["custom-143", "Organizations & policy / Policy & reporting", "What international agreement requires countries to detect and report certain public health threats that could spread across borders?", "International Health Regulations"],
-  ["custom-144", "Lab methods / Diagnostic tests", "A laboratory’s negative control produces a positive result during a testing run. What problem should investigators suspect?", "Contamination"],
-  ["custom-145", "Lab methods / Diagnostic tests", "A known positive control fails to produce a signal in a diagnostic test run. What does this suggest about the run?", "Assay failure"],
-  ["custom-146", "Immunity & vaccines / Vaccines & trials", "In a study, 8% of unvaccinated people become ill compared with 2% of vaccinated people. What is the estimated vaccine effectiveness?", "75%"]
+  [
+    "custom-004",
+    "Epi basics & definitions / Rates & measures",
+    "A school has 30 existing asthma cases among 600 students on September 1. What measure is 5%?",
+    "Point prevalence"
+  ],
+  [
+    "custom-007",
+    "Epi basics & definitions / Rates & measures",
+    "After an imported measles case, 6 of 30 susceptible household contacts become ill. What is this proportion called?",
+    "Secondary attack rate"
+  ],
+  [
+    "custom-009",
+    "Epi basics & definitions / Rates & measures",
+    "An incidence rate uses the total time each participant remains at risk. What denominator does it use?",
+    "Person-time"
+  ],
+  [
+    "custom-010",
+    "Epi basics & definitions / Rates & measures",
+    "A disease has 50 new cases this year and 500 people currently living with it. Which count is incidence?",
+    "50 new cases"
+  ],
+  [
+    "custom-011",
+    "Study design / Observational designs",
+    "Researchers select people with and without leukemia, then compare their earlier pesticide exposure. What design is this?",
+    "Case-control study"
+  ],
+  [
+    "custom-012",
+    "Study design / Observational designs",
+    "Researchers enroll people by whether they drink well water, then compare later rates of stomach illness. What design is this?",
+    "Cohort study"
+  ],
+  [
+    "custom-013",
+    "Study design / Observational designs",
+    "Researchers measure current exercise and blood pressure once in a sample of adults. What design is this?",
+    "Cross-sectional study"
+  ],
+  [
+    "custom-014",
+    "Study design / Observational designs",
+    "A researcher compares county-level smoking rates with county-level cancer rates, without individual records. What design is this?",
+    "Ecological study"
+  ],
+  [
+    "custom-015",
+    "Study design / Trials & interventions",
+    "A trial assigns participants by coin flip to a new vaccine or placebo. What feature makes this randomized?",
+    "Random allocation"
+  ],
+  [
+    "custom-016",
+    "Study design / Trials & interventions",
+    "Neither participants nor outcome assessors know who received the active treatment. What trial feature is used?",
+    "Double blinding"
+  ],
+  [
+    "custom-017",
+    "Study design / Trials & interventions",
+    "A hospital introduces a handwashing program on one ward and compares infections before and after, with no control ward. What design is this?",
+    "Before-after study"
+  ],
+  [
+    "custom-018",
+    "Study design / Observational designs",
+    "A case-control study chooses each control from people who could have become a case at the same time. What sampling approach is this?",
+    "Incidence density sampling"
+  ],
+  [
+    "custom-019",
+    "Study design / Observational designs",
+    "A study compares people who received a medication with similar people who did not, using existing medical records and no assigned treatment. What broad design category is this?",
+    "Observational study"
+  ],
+  [
+    "custom-020",
+    "Study design / Observational designs",
+    "A researcher follows a group of workers who all handled asbestos and records several different health outcomes. Which design is suited to this?",
+    "Cohort study"
+  ],
+  [
+    "custom-022",
+    "Statistics concepts / Confidence intervals & estimates",
+    "An odds ratio has a 95% confidence interval of 1.4 to 2.1. What conclusion is supported at the 0.05 level?",
+    "Statistically significant association"
+  ],
+  [
+    "custom-023",
+    "Statistics concepts / Confidence intervals & estimates",
+    "Two studies estimate the same effect, but one has a much narrower confidence interval. Which study has greater precision?",
+    "The narrower interval"
+  ],
+  [
+    "custom-024",
+    "Statistics concepts / Hypothesis tests & p-values",
+    "A result has p = 0.03 with a prespecified alpha of 0.05. What decision should investigators make about the null hypothesis?",
+    "Reject the null hypothesis"
+  ],
+  [
+    "custom-026",
+    "Statistics concepts / Hypothesis tests & p-values",
+    "A researcher tests 40 outcomes and reports only the one with p < 0.05. What problem can this create?",
+    "Multiple comparisons"
+  ],
+  [
+    "custom-027",
+    "Statistics concepts / Probability & distributions",
+    "In a strongly right-skewed income distribution, is the mean usually above or below the median?",
+    "Above"
+  ],
+  [
+    "custom-029",
+    "Statistics concepts / Probability & distributions",
+    "A sample's standard deviation is large. Are its values generally more spread out or more clustered around the mean?",
+    "More spread out"
+  ],
+  [
+    "custom-030",
+    "Statistics concepts / Probability & distributions",
+    "An estimate is standardized so age differences between two populations do not distort their comparison. What type of rate is reported?",
+    "Age-adjusted rate"
+  ],
+  [
+    "custom-031",
+    "Lab methods / Diagnostic tests",
+    "A rapid test is used to screen a large group. Which property helps ensure few infected people are missed?",
+    "High sensitivity"
+  ],
+  [
+    "custom-032",
+    "Lab methods / Diagnostic tests",
+    "A confirmatory test aims to minimize false positives. Which property should be high?",
+    "Specificity"
+  ],
+  [
+    "custom-033",
+    "Lab methods / Diagnostic tests",
+    "A patient tests positive, and the clinician asks how likely the patient truly has the disease. Which measure answers this?",
+    "Positive predictive value"
+  ],
+  [
+    "custom-034",
+    "Lab methods / Diagnostic tests",
+    "A patient tests negative, and the clinician asks how likely the patient is truly disease-free. Which measure answers this?",
+    "Negative predictive value"
+  ],
+  [
+    "custom-035",
+    "Lab methods / Diagnostic tests",
+    "A test's sensitivity stays fixed, but disease prevalence rises. What happens to its positive predictive value?",
+    "It increases"
+  ],
+  [
+    "custom-036",
+    "Lab methods / Diagnostic tests",
+    "A test detects antibodies made by the patient's immune system rather than pathogen genetic material. What kind of test is this?",
+    "Serologic test"
+  ],
+  [
+    "custom-037",
+    "Lab methods / Laboratory methods & genetics",
+    "A laboratory amplifies a pathogen's DNA through repeated temperature cycles. Which method is being used?",
+    "PCR"
+  ],
+  [
+    "custom-038",
+    "Lab methods / Laboratory methods & genetics",
+    "A culture grows bacteria from a patient's specimen so they can be identified and tested against drugs. What is the drug test called?",
+    "Antimicrobial susceptibility testing"
+  ],
+  [
+    "custom-039",
+    "Lab methods / Laboratory methods & genetics",
+    "A sequencing lab compares pathogen genomes to identify mutations shared by outbreak cases. What is it comparing?",
+    "Genetic sequences"
+  ],
+  [
+    "custom-040",
+    "Lab methods / Laboratory methods & genetics",
+    "A laboratory uses antibodies tagged with a fluorescent dye to locate a pathogen in tissue. What method is this?",
+    "Immunofluorescence"
+  ],
+  [
+    "custom-041",
+    "Surveillance / Surveillance methods",
+    "Hospitals in a chosen network send weekly reports, even when they see no cases. What reporting feature is this?",
+    "Zero reporting"
+  ],
+  [
+    "custom-042",
+    "Surveillance / Surveillance methods",
+    "A health department routinely receives case reports from clinicians without actively searching records. What surveillance type is this?",
+    "Passive surveillance"
+  ],
+  [
+    "custom-043",
+    "Surveillance / Surveillance methods",
+    "An epidemiologist calls every hospital daily to find unreported cases. What surveillance type is this?",
+    "Active surveillance"
+  ],
+  [
+    "custom-044",
+    "Surveillance / Reporting & monitoring",
+    "A system tracks a small set of hospitals selected to represent wider disease trends. What surveillance design is this?",
+    "Sentinel surveillance"
+  ],
+  [
+    "custom-045",
+    "Surveillance / Surveillance methods",
+    "A health department combines lab reports, school absence, and emergency visits to detect an unusual rise. What activity is this?",
+    "Syndromic surveillance"
+  ],
+  [
+    "custom-046",
+    "Outbreak investigation / Case definitions & steps",
+    "An outbreak team first confirms that reported cases truly meet the illness criteria. Which investigation step is this?",
+    "Verify diagnosis"
+  ],
+  [
+    "custom-047",
+    "Outbreak investigation / Case definitions & steps",
+    "Investigators interview early patients about meals and activities to develop possible explanations. What are they generating?",
+    "Hypotheses"
+  ],
+  [
+    "custom-050",
+    "Outbreak investigation / Exposure & source finding",
+    "An outbreak team finds that illness began after a single catered meal and cases occurred within one incubation period. What source pattern is likely?",
+    "Point source"
+  ],
+  [
+    "custom-051",
+    "Graphs & data display / Graphs & epidemic curves",
+    "An epidemic curve has several sharp peaks, each about one incubation period after the previous peak. What spread pattern does this suggest?",
+    "Propagated spread"
+  ],
+  [
+    "custom-052",
+    "Graphs & data display / Graphs & epidemic curves",
+    "An epidemic curve has a long plateau after a contaminated water system remains in use. What source pattern fits?",
+    "Continuous common source"
+  ],
+  [
+    "custom-053",
+    "Graphs & data display / Graphs & epidemic curves",
+    "An epidemic curve plots the number of new cases against what variable?",
+    "Time"
+  ],
+  [
+    "custom-054",
+    "Graphs & data display / Maps & spatial data",
+    "A map marks each patient's home with a point to look for geographic clustering. What map type is this?",
+    "Spot map"
+  ],
+  [
+    "custom-055",
+    "Graphs & data display / Maps & spatial data",
+    "A map scales each region's area according to its population rather than its land size. What map is this?",
+    "Cartogram"
+  ],
+  [
+    "custom-056",
+    "Transmission & chain of infection / Chain of infection",
+    "A person inhales influenza virus through the nose. Which chain-of-infection link is the nose?",
+    "Portal of entry"
+  ],
+  [
+    "custom-057",
+    "Transmission & chain of infection / Chain of infection",
+    "Respiratory secretions leave an infected person through the mouth and nose. Which chain-of-infection link is this?",
+    "Portal of exit"
+  ],
+  [
+    "custom-058",
+    "Transmission & chain of infection / Chain of infection",
+    "A contaminated food item carries Salmonella between the reservoir and a diner. What transmission vehicle is involved?",
+    "Food"
+  ],
+  [
+    "custom-059",
+    "Transmission & chain of infection / Transmission routes",
+    "A tick transfers a pathogen from an animal reservoir to a person. What transmission route is this?",
+    "Vector-borne transmission"
+  ],
+  [
+    "custom-060",
+    "Transmission & chain of infection / Transmission routes",
+    "An infected pregnant person transmits a pathogen to the fetus before birth. What route is this?",
+    "Vertical transmission"
+  ],
+  [
+    "custom-061",
+    "Transmission & chain of infection / Transmission routes",
+    "A pathogen spreads when contaminated hands move it from a bathroom surface to ready-to-eat food. What route is this?",
+    "Fecal-oral transmission"
+  ],
+  [
+    "custom-062",
+    "Prevention & natural history / Natural history",
+    "A person is infected but has no symptoms yet and will develop symptoms later. Which disease period are they in?",
+    "Incubation period"
+  ],
+  [
+    "custom-063",
+    "Prevention & natural history / Natural history",
+    "A person has vague early symptoms before the distinctive features of an illness appear. What period is this?",
+    "Prodromal period"
+  ],
+  [
+    "custom-064",
+    "Prevention & natural history / Prevention levels",
+    "A clinic finds precancerous lesions during screening before symptoms begin. Which prevention level is this?",
+    "Secondary"
+  ],
+  [
+    "custom-065",
+    "Prevention & natural history / Prevention levels",
+    "A smoking-cessation program treats people who already have lung disease to reduce disability. Which prevention level is this?",
+    "Tertiary"
+  ],
+  [
+    "custom-066",
+    "Prevention & natural history / Prevention levels",
+    "City planning adds safe walking paths before inactivity becomes common. Which prevention level is this?",
+    "Primordial"
+  ],
+  [
+    "custom-067",
+    "Immunity & vaccines / Immune response",
+    "A person recovers from measles and later resists reinfection because their immune system remembers the virus. What is this called?",
+    "Immunologic memory"
+  ],
+  [
+    "custom-068",
+    "Immunity & vaccines / Immune response",
+    "A baby receives ready-made antibodies through a placental transfer. What immunity type is this?",
+    "Natural passive immunity"
+  ],
+  [
+    "custom-069",
+    "Immunity & vaccines / Vaccines & trials",
+    "A vaccine uses a harmless piece of a pathogen rather than the whole organism. What broad vaccine type is this?",
+    "Subunit vaccine"
+  ],
+  [
+    "custom-070",
+    "Immunity & vaccines / Vaccines & trials",
+    "A vaccine contains a weakened form of a pathogen that can replicate but usually causes little disease. What type is it?",
+    "Live attenuated vaccine"
+  ],
+  [
+    "custom-071",
+    "Immunity & vaccines / Vaccines & trials",
+    "A community has enough immune people that chains of transmission are less likely to continue. What effect is this?",
+    "Herd immunity"
+  ],
+  [
+    "custom-072",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "A suspected exposure occurs before disease onset. Which causal criterion must this satisfy?",
+    "Temporality"
+  ],
+  [
+    "custom-073",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "A relationship appears in many populations, study designs, and settings. Which Bradford Hill criterion does this support?",
+    "Consistency"
+  ],
+  [
+    "custom-074",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "As exposure dose rises, disease risk rises in parallel. Which causal criterion is illustrated?",
+    "Biological gradient"
+  ],
+  [
+    "custom-075",
+    "Causation (Hill, Koch, Evans) / Causal reasoning",
+    "A factor that must be present in every sufficient causal combination is called what?",
+    "Necessary cause"
+  ],
+  [
+    "custom-076",
+    "Causation (Hill, Koch, Evans) / Causal reasoning",
+    "Several component causes combine to form one complete causal mechanism in Rothman's model. What is the complete combination called?",
+    "Sufficient cause"
+  ],
+  [
+    "custom-077",
+    "Bias & confounding / Confounding & effect modification",
+    "Age is linked to both vaccination and severe disease, distorting the observed vaccine effect. What is age in this analysis?",
+    "Confounder"
+  ],
+  [
+    "custom-078",
+    "Bias & confounding / Selection & information bias",
+    "Cases recall a past meal more carefully than controls because they are trying to explain their illness. What bias may result?",
+    "Recall bias"
+  ],
+  [
+    "custom-079",
+    "Bias & confounding / Selection & information bias",
+    "A laboratory test classifies cases as exposed more often than it classifies controls with the same true exposure. What bias is this?",
+    "Differential misclassification"
+  ],
+  [
+    "custom-080",
+    "Bias & confounding / Selection & information bias",
+    "People with mild symptoms are less likely to answer an outbreak survey than people with severe symptoms. What kind of bias may this cause?",
+    "Nonresponse bias"
+  ],
+  [
+    "custom-081",
+    "Pathogens & diseases / Pathogens & transmission",
+    "A patient develops a descending paralysis after eating improperly canned vegetables. Which bacterial toxin is the likely cause?",
+    "Botulinum toxin"
+  ],
+  [
+    "custom-082",
+    "Pathogens & diseases / Pathogens & transmission",
+    "A child has a barking cough and a membrane in the throat after missing routine vaccines. Which bacterium is a concern?",
+    "Corynebacterium diphtheriae"
+  ],
+  [
+    "custom-083",
+    "Pathogens & diseases / Disease characteristics",
+    "An illness begins suddenly and lasts only a short time. What time-course term describes it?",
+    "Acute"
+  ],
+  [
+    "custom-084",
+    "Pathogens & diseases / Disease characteristics",
+    "A disease persists for years and may slowly worsen. What time-course term describes it?",
+    "Chronic"
+  ],
+  [
+    "custom-085",
+    "Pathogens & diseases / Pathogens & transmission",
+    "A prion disease affects the brain after a long incubation and is linked to contaminated beef. What disease is this?",
+    "Variant Creutzfeldt-Jakob disease"
+  ],
+  [
+    "custom-086",
+    "Foodborne & waterborne / Foodborne & waterborne outbreaks",
+    "Several people develop bloody diarrhea and kidney injury after eating undercooked hamburger. Which pathogen is a leading concern?",
+    "E. coli O157:H7"
+  ],
+  [
+    "custom-087",
+    "Foodborne & waterborne / Foodborne & waterborne outbreaks",
+    "A person develops fever and diarrhea after eating contaminated eggs. Which bacterium is a common cause?",
+    "Salmonella"
+  ],
+  [
+    "custom-088",
+    "Foodborne & waterborne / Foodborne & waterborne outbreaks",
+    "A pregnant patient develops fever after eating unpasteurized soft cheese. Which foodborne pathogen is especially concerning?",
+    "Listeria monocytogenes"
+  ],
+  [
+    "custom-089",
+    "Foodborne & waterborne / Food safety & prevention",
+    "A cook uses the same cutting board for raw chicken and salad without washing it. What food-safety hazard occurred?",
+    "Cross-contamination"
+  ],
+  [
+    "custom-090",
+    "Foodborne & waterborne / Food safety & prevention",
+    "A food handler keeps cooked rice warm at room temperature for several hours. What condition enables bacterial growth?",
+    "Time-temperature abuse"
+  ],
+  [
+    "custom-091",
+    "History & people / Pioneers",
+    "A physician mapped cholera deaths around a London water pump in 1854. Who was he?",
+    "John Snow"
+  ],
+  [
+    "custom-092",
+    "History & people / Pioneers",
+    "A physician required handwashing with chlorinated lime after autopsies to reduce childbed fever. Who was he?",
+    "Ignaz Semmelweis"
+  ],
+  [
+    "custom-093",
+    "History & people / Pioneers",
+    "A nurse used mortality statistics to argue for sanitation improvements during the Crimean War. Who was she?",
+    "Florence Nightingale"
+  ],
+  [
+    "custom-094",
+    "History & people / Discoveries & milestones",
+    "A controlled trial among sailors showed citrus fruit prevented scurvy. Which physician conducted it?",
+    "James Lind"
+  ],
+  [
+    "custom-095",
+    "Organizations & policy / Public health organizations",
+    "Which U.S. agency coordinates national public health surveillance and outbreak response?",
+    "CDC"
+  ],
+  [
+    "custom-096",
+    "Organizations & policy / Public health organizations",
+    "Which international agency coordinates global public health guidance under the International Health Regulations?",
+    "World Health Organization"
+  ],
+  [
+    "custom-097",
+    "Organizations & policy / Policy & reporting",
+    "A clinician reports a legally reportable disease to the local health department. What reporting category is it?",
+    "Notifiable disease"
+  ],
+  [
+    "custom-098",
+    "Organizations & policy / Public health organizations",
+    "A federal network uses DNA patterns to link foodborne bacterial isolates across outbreaks. What network is this?",
+    "PulseNet"
+  ],
+  [
+    "custom-099",
+    "Statistics concepts / Hypothesis tests & p-values",
+    "A study estimates a risk ratio of exactly 1.0. What does this indicate about the observed risks?",
+    "No difference"
+  ],
+  [
+    "custom-101",
+    "Study design / Observational designs",
+    "Investigators compare illness in all guests who did and did not eat each dish at a wedding. Which measure can they calculate directly?",
+    "Risk ratio"
+  ],
+  [
+    "custom-102",
+    "Study design / Observational designs",
+    "Investigators sample cases and controls after a restaurant outbreak and compare prior food exposures. Which measure is commonly calculated?",
+    "Odds ratio"
+  ],
+  [
+    "custom-103",
+    "Outbreak investigation / Exposure & source finding",
+    "A single food has the highest attack rate among people who ate it and a low rate among those who did not. What should investigators suspect?",
+    "That food"
+  ],
+  [
+    "custom-104",
+    "Outbreak investigation / Case definitions & steps",
+    "An outbreak team lists each patient with age, symptom onset, and likely exposures. What tool are they creating?",
+    "Line list"
+  ],
+  [
+    "custom-105",
+    "Outbreak investigation / Case definitions & steps",
+    "Investigators compare illness rates between exposed and unexposed groups to test a food hypothesis. Which investigation step is this?",
+    "Evaluate hypotheses"
+  ],
+  [
+    "custom-106",
+    "Transmission & chain of infection / Chain of infection",
+    "A community has poor nutrition and low vaccine coverage, making residents easier to infect. Which chain link do they represent?",
+    "Susceptible host"
+  ],
+  [
+    "custom-107",
+    "Transmission & chain of infection / Chain of infection",
+    "A contaminated water tank maintains Legionella between outbreaks. What chain-of-infection component is the tank?",
+    "Reservoir"
+  ],
+  [
+    "custom-108",
+    "Transmission & chain of infection / Chain of infection",
+    "A mosquito acquires a virus from an infected bird and later passes it to a person. What is the mosquito?",
+    "Vector"
+  ],
+  [
+    "custom-109",
+    "Prevention & natural history / Natural history",
+    "A person has been infected but remains symptom-free and can transmit the pathogen. What type of carrier are they?",
+    "Asymptomatic carrier"
+  ],
+  [
+    "custom-110",
+    "Prevention & natural history / Prevention levels",
+    "A nurse teaches people with diabetes how to prevent foot ulcers and disability. Which prevention level is this?",
+    "Tertiary"
+  ],
+  [
+    "custom-112",
+    "Immunity & vaccines / Vaccines & trials",
+    "A vaccine performs well in a tightly controlled trial. Which measure describes performance under those ideal conditions?",
+    "Efficacy"
+  ],
+  [
+    "custom-113",
+    "Immunity & vaccines / Vaccines & trials",
+    "A vaccine performs well in routine clinics with typical patients and adherence. Which measure describes this?",
+    "Effectiveness"
+  ],
+  [
+    "custom-114",
+    "Lab methods / Laboratory methods & genetics",
+    "A lab runs a blank sample alongside patient samples to detect contamination introduced during processing. What control is the blank?",
+    "Negative control"
+  ],
+  [
+    "custom-115",
+    "Lab methods / Laboratory methods & genetics",
+    "A lab runs a sample known to contain the target organism to check whether the assay can detect it. What control is this?",
+    "Positive control"
+  ],
+  [
+    "custom-116",
+    "Graphs & data display / Graphs & epidemic curves",
+    "A line graph shows weekly counts of a disease across a year. What feature is most useful for spotting seasonality?",
+    "Repeating peaks"
+  ],
+  [
+    "custom-117",
+    "Bias & confounding / Confounding & effect modification",
+    "The effect of a vaccine is strong in older adults but weak in children, even after controlling confounding. What phenomenon may this be?",
+    "Effect modification"
+  ],
+  [
+    "custom-118",
+    "Bias & confounding / Selection & information bias",
+    "A survey question labels one treatment as dangerous, leading respondents to give different answers. What bias is introduced by the interviewer?",
+    "Interviewer bias"
+  ],
+  [
+    "custom-119",
+    "Epi basics & definitions / Frequency & patterns",
+    "A disease occurs at a steady low level in a population but occasionally rises above expectation. What is the steady baseline called?",
+    "Endemic level"
+  ],
+  [
+    "custom-120",
+    "Epi basics & definitions / Frequency & patterns",
+    "Cases occur irregularly with no predictable pattern and no sustained transmission. What pattern is this?",
+    "Sporadic"
+  ],
+  [
+    "custom-121",
+    "Pathogens & diseases / Pathogens & transmission",
+    "A patient develops an expanding erythema migrans rash after a tick bite in the northeastern United States. Which bacterial disease is likely?",
+    "Lyme disease"
+  ],
+  [
+    "custom-122",
+    "Pathogens & diseases / Pathogens & transmission",
+    "A patient develops fever, jaundice, and kidney injury after exposure to floodwater contaminated by animal urine. Which infection is likely?",
+    "Leptospirosis"
+  ],
+  [
+    "custom-123",
+    "Foodborne & waterborne / Foodborne & waterborne outbreaks",
+    "People develop vomiting and diarrhea after swimming in water contaminated with human sewage. What transmission route is most likely?",
+    "Fecal-oral"
+  ],
+  [
+    "custom-124",
+    "Foodborne & waterborne / Foodborne & waterborne outbreaks",
+    "A restaurant outbreak affects only people who drank ice from one machine; the water supply is contaminated. What is the likely vehicle?",
+    "Contaminated ice"
+  ],
+  [
+    "custom-125",
+    "Causation (Hill, Koch, Evans) / Koch & Evans postulates",
+    "A researcher shows that a pathogen is present in every diseased host but absent from healthy hosts. Which classic framework is being applied?",
+    "Koch's postulates"
+  ],
+  [
+    "custom-126",
+    "Causation (Hill, Koch, Evans) / Bradford Hill criteria",
+    "A suspected cause has a biologically plausible mechanism supported by laboratory evidence. Which causal criterion does this support?",
+    "Plausibility"
+  ],
+  [
+    "custom-127",
+    "Study design / Trials & interventions",
+    "Participants receive treatment A for a month, then switch to treatment B after a washout period. What trial design is this?",
+    "Crossover trial"
+  ],
+  [
+    "custom-128",
+    "Study design / Observational designs",
+    "Investigators match each case with a control of the same age and sex. What design feature is this?",
+    "Matching"
+  ],
+  [
+    "custom-129",
+    "Statistics concepts / Hypothesis tests & p-values",
+    "A researcher sees a statistically significant result but the actual effect is too small to matter to patients. What distinction is this?",
+    "Clinical significance"
+  ],
+  [
+    "custom-130",
+    "Statistics concepts / Confidence intervals & estimates",
+    "A study is repeated with a much larger sample, and its confidence interval becomes narrower. What improved?",
+    "Precision"
+  ],
+  [
+    "custom-131",
+    "Famous outbreaks",
+    "The 1993 Jack in the Box outbreak was linked to undercooked hamburgers. Which pathogen caused the severe illnesses?",
+    "E. coli O157:H7"
+  ],
+  [
+    "custom-132",
+    "Famous outbreaks",
+    "A multistate outbreak linked to cantaloupes in 2011 caused severe illness among pregnant people and older adults. Which pathogen was responsible?",
+    "Listeria monocytogenes"
+  ],
+  [
+    "custom-133",
+    "Famous outbreaks",
+    "The 1976 Philadelphia outbreak that gave Legionnaires’ disease its name occurred during what gathering?",
+    "American Legion convention"
+  ],
+  [
+    "custom-134",
+    "Chronic, environmental & injury / Chronic & environmental disease",
+    "A miner develops progressive lung scarring after years of inhaling crystalline silica dust. What disease is this?",
+    "Silicosis"
+  ],
+  [
+    "custom-135",
+    "Chronic, environmental & injury / Chronic & environmental disease",
+    "Which summary measure combines years lost to early death with years lived with disability?",
+    "DALY"
+  ],
+  [
+    "custom-136",
+    "Chronic, environmental & injury / Chronic & environmental disease",
+    "In burden-of-disease calculations, what quantity counts the years lost when someone dies earlier than expected?",
+    "Years of life lost"
+  ],
+  [
+    "custom-137",
+    "Chronic, environmental & injury / Chronic & environmental disease",
+    "A child with pica lives in a home with peeling paint and develops a high blood lead level. Which toxic metal is the concern?",
+    "Lead"
+  ],
+  [
+    "custom-138",
+    "Foodborne & waterborne / Foodborne & waterborne outbreaks",
+    "Several people develop rapid vomiting after eating rice that was cooked earlier and held warm for hours. Which bacterium is a likely cause?",
+    "Bacillus cereus"
+  ],
+  [
+    "custom-139",
+    "Foodborne & waterborne / Foodborne & waterborne outbreaks",
+    "A person develops fever and muscle pain after eating undercooked pork containing parasite larvae. Which parasite is a likely cause?",
+    "Trichinella"
+  ],
+  [
+    "custom-140",
+    "Foodborne & waterborne / Foodborne & waterborne outbreaks",
+    "People become ill after eating a toxin that bacteria produced in food before it was served. What type of foodborne illness is this?",
+    "Food intoxication"
+  ],
+  [
+    "custom-141",
+    "Foodborne & waterborne / Foodborne & waterborne outbreaks",
+    "People eat live bacteria in contaminated food, and the bacteria then multiply in the intestine. What type of illness is this?",
+    "Foodborne infection"
+  ],
+  [
+    "custom-142",
+    "Organizations & policy / Public health organizations",
+    "Which U.S. agency enforces workplace safety rules and investigates hazards that can injure or sicken workers?",
+    "OSHA"
+  ],
+  [
+    "custom-143",
+    "Organizations & policy / Policy & reporting",
+    "What international agreement requires countries to detect and report certain public health threats that could spread across borders?",
+    "International Health Regulations"
+  ],
+  [
+    "custom-144",
+    "Lab methods / Diagnostic tests",
+    "A laboratory’s negative control produces a positive result during a testing run. What problem should investigators suspect?",
+    "Contamination"
+  ],
+  [
+    "custom-145",
+    "Lab methods / Diagnostic tests",
+    "A known positive control fails to produce a signal in a diagnostic test run. What does this suggest about the run?",
+    "Assay failure"
+  ]
 ]

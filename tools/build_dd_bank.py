@@ -216,6 +216,21 @@ DUPLICATE_QUESTION_IDS = {
     "qff6775b602",  # zoonosis
 }
 
+# These source items require arithmetic or recalling a numeric formula rather
+# than identifying an epidemiology concept, so they are omitted from the typed-answer bank.
+MATH_QUESTION_IDS = {
+    "q88f0787af3",  # calculate person-time from a follow-up diagram
+    "qb4fa38b19e",  # DALY formula calculation
+    "qfb3b38a2d0",  # numeric area-under-the-curve value
+    "qffd3891e02",  # relative-risk formula component
+    "q647bfb4b25",  # herd-immunity-threshold formula
+    "qe15a893904",  # calculate threshold from R0
+    "qdb65ea2035",  # threshold definition includes its formula
+    "q75788668c3",  # numeric relative-risk interpretation
+    "q7844aed27b",  # numeric significance-level comparison
+    "q72482b3fef",  # statistical-power formula
+}
+
 # These labels make the existing topic groups browsable at a useful subcategory level.
 SUBTOPICS = {
     "epi-basics": [("Rates & measures", r"rate|risk|incidence|prevalence|morbidity|mortality|attack rate|case fatality|relative risk|odds ratio"), ("Frequency & patterns", r"endemic|epidemic|pandemic|sporadic|hyperendemic|holoendemic|outbreak")],
@@ -276,6 +291,8 @@ duplicate_count = 0
 binary_count = 0
 missing_choices_count = 0
 for q in QUESTIONS:
+    if q["id"] in MATH_QUESTION_IDS:
+        continue
     if q["id"] in UNANSWERABLE_QUESTION_IDS:
         unanswerable_count += 1
         continue
