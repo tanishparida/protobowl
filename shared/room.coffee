@@ -651,8 +651,13 @@ class QuizRoom
 				if @difficulty and @difficulty not in difficulties
 					@difficulty = ''
 				if @category and @category isnt 'custom'
-					if @category not in categories
-						@category = ''
+					selected_category_exists = @category in categories
+					unless selected_category_exists
+						for cat in categories
+							if cat.indexOf(@category + ' / ') is 0
+								selected_category_exists = true
+								break
+					@category = '' unless selected_category_exists
 
 				if @distribution
 					for cat in categories
